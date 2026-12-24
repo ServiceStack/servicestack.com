@@ -1,4 +1,4 @@
-import { Check, ChevronDown, CloudOff, HeartHandshake, Lightbulb, Moon, Music, Tablet, Undo2, Users, WifiOff } from "lucide-react"
+import { Check, ChevronDown, CloudOff, HeartHandshake, Laptop, Lightbulb, Moon, Music, Tablet, Undo2, Users, WifiOff } from "lucide-react"
 import { ASSETS, efforts, shotUrl, stats } from "./data"
 
 export function SectionHeading({ eyebrow, title, children }: { eyebrow: string, title: React.ReactNode, children?: React.ReactNode }) {
@@ -25,7 +25,7 @@ export function Hero() {
                 </p>
                 <div className="it-in mt-8 flex flex-wrap items-center justify-center gap-5" style={{ animationDelay: '.4s' }}>
                     <a href="#works" className="it-btn">See the works <ChevronDown className="h-5 w-5" /></a>
-                    <span className="text-xl italic text-it-ivory/85">Coming soon to iPad</span>
+                    <span className="text-xl italic text-it-ivory/85">Coming soon to iPad and Mac</span>
                 </div>
             </div>
             <div className="it-in relative mx-auto mt-14 max-w-5xl px-4 pb-20 sm:px-6 sm:pb-28" style={{ animationDelay: '.55s' }}>
@@ -57,12 +57,12 @@ const features = [
     {
         shot: 'blocks', title: 'Lift a block. Feel it settle.',
         text: 'Drag maple, walnut, oak and cherry onto the board until there isn’t a gap left. A gold outline shows where each block will land, and a faint drawing shows what you’re making.',
-        points: ['Big blocks that float clear of your finger', 'Move a block again whenever you like', 'You can’t fail a masterpiece'],
+        points: ['Big blocks, moved with a finger or the mouse', 'Move a block again whenever you like', 'You can’t fail a masterpiece'],
     },
     {
         shot: 'reveal', title: 'A sweep of golden light',
         text: 'When the last block drops in, the joins glow and your plain wooden shapes become the finished work, with one good story about it to take away.',
-        points: ['Buildings and sculptures appear as inlaid wood', 'Paintings and portraits come from the original works', 'Look closer: pinch to zoom in your museum'],
+        points: ['Buildings and sculptures appear as inlaid wood', 'Famous paintings come from the original works', 'Look closer: pinch to zoom in your museum'],
     },
     {
         shot: 'classic', title: 'And Classic, for every night',
@@ -163,6 +163,7 @@ export function Pricing() {
                         <ul className="mt-5 space-y-2 text-xl text-it-ivory/90">
                             <li>Six more masterpieces, including the <em>Mona Lisa</em></li>
                             <li>New evenings after that, when all twelve return in new pieces</li>
+                            <li>Buy it once for both iPad and Mac</li>
                             <li>Family Sharing included</li>
                         </ul>
                     </div>
@@ -170,8 +171,9 @@ export function Pricing() {
                 <p className="mx-auto mt-8 max-w-2xl text-center text-xl italic text-it-ivory/85" data-reveal>
                     US price; it varies by country. No ads and no subscription.
                 </p>
-                <ul className="mx-auto mt-12 grid max-w-4xl gap-6 text-lg sm:grid-cols-3" data-reveal>
+                <ul className="mx-auto mt-12 grid max-w-5xl gap-6 text-lg sm:grid-cols-2 lg:grid-cols-4" data-reveal>
                     <li className="flex items-center gap-3"><Tablet className="h-7 w-7 text-it-gold" /><span><strong className="block text-xl font-semibold">iPad</strong><span className="text-it-mist">iPadOS 17 or later</span></span></li>
+                    <li className="flex items-center gap-3"><Laptop className="h-7 w-7 text-it-gold" /><span><strong className="block text-xl font-semibold">Mac</strong><span className="text-it-mist">macOS 14 or later</span></span></li>
                     <li className="flex items-center gap-3"><Users className="h-7 w-7 text-it-gold" /><span><strong className="block text-xl font-semibold">Need a hand?</strong><a href="/games/support?game=intarsio" className="text-it-mist underline decoration-it-gold/50 underline-offset-4 hover:text-it-gold">Help and support</a></span></li>
                     <li className="flex items-center gap-3"><CloudOff className="h-7 w-7 text-it-gold" /><span><strong className="block text-xl font-semibold">No data collected</strong><a href="/games/intarsio/privacy" className="text-it-mist underline decoration-it-gold/50 underline-offset-4 hover:text-it-gold">Privacy policy</a></span></li>
                 </ul>

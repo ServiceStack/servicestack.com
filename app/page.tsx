@@ -136,7 +136,7 @@ export default function Home() {
               <p className="mt-4 max-w-md text-base leading-relaxed text-slate-200 sm:text-lg">
                 Fit wooden blocks together, complete the masterpieces of Italy and hang them in your own museum. Six works and Classic are free, with no ads.
               </p>
-              <p className="mt-2 text-sm font-medium text-slate-400">iPad</p>
+              <p className="mt-2 text-sm font-medium text-slate-400">iPad · Mac</p>
               <span className="mt-7 inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-b from-amber-100 to-amber-400 px-6 py-3 font-bold text-amber-950 shadow-lg shadow-amber-400/30 transition-transform group-hover:translate-x-1">
                 Explore the game <ArrowRight className="h-4 w-4" />
               </span>

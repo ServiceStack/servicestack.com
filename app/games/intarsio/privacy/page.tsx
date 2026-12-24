@@ -4,7 +4,7 @@ import { fontVariables } from "@/components/intarsio/fonts"
 import { ASSETS, CONTACT } from "@/components/intarsio/data"
 import { SiteFooter } from "@/components/intarsio/sections"
 
-const description = 'Intarsio collects no personal data. No accounts, analytics, ads or tracking: your progress stays on your iPad.'
+const description = 'Intarsio collects no personal data. No accounts, analytics, ads or tracking: your progress stays on your device.'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy · Intarsio',
@@ -32,10 +32,10 @@ const sections = [
     </>,
   },
   {
-    title: 'Your museum stays on your iPad',
+    title: 'Your museum stays on your device',
     body: <>
-      Your progress, scores and sound settings are stored only on your iPad. We never receive them. If you back up your
-      iPad, Apple may include them in that backup. Deleting the game removes them from the iPad.
+      Your progress, scores and sound settings are stored only on the iPad or Mac you play on. We never receive them, and they
+      don&rsquo;t move between devices. If you back up your iPad or Mac, that backup may include them.
     </>,
   },
   {

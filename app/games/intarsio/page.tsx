@@ -6,10 +6,10 @@ import Gallery from "@/components/intarsio/gallery"
 import { RevealObserver } from "@/components/spell-stone/effects"
 import { Comforts, Features, Hero, Pricing, SectionHeading, SiteFooter, Stats } from "@/components/intarsio/sections"
 
-const description = 'A calm wooden block puzzle for iPad. Fit the pieces together, complete 12 Italian masterpieces and hang them in your own museum. Six are free, with no ads.'
+const description = 'A calm wooden block puzzle for iPad and Mac. Fit the pieces together, complete 12 Italian masterpieces and hang them in your own museum. Six are free, with no ads.'
 
 export const metadata: Metadata = {
-  title: 'Intarsio · Wooden art puzzles for iPad by ServiceStack',
+  title: 'Intarsio · Wooden art puzzles for iPad and Mac by ServiceStack',
   description,
   alternates: { canonical: '/games/intarsio' },
   icons: { icon: '/img/intarsio/favicon-64.png', apple: '/img/intarsio/apple-icon-180.png' },

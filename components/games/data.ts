@@ -25,7 +25,7 @@ export const games: SupportedGame[] = [
     { id: 'carte-diem', name: 'Carte Diem', genre: 'Solitaire and classic card games', status: 'Coming soon',
       devices: ['iPad', 'Mac', 'Other'] },
     { id: 'intarsio', name: 'Intarsio', genre: 'Wooden puzzles, Italian art', status: 'Coming soon',
-      devices: ['iPad', 'Other'] },
+      devices: ['iPad', 'Mac', 'Other'] },
     { id: 'glass-tide', name: 'Glass Tide', genre: 'Sea glass block puzzle', status: 'Coming soon',
       devices: ['iPad', 'Mac', 'Other'] },
 ]

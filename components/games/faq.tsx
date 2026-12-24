@@ -289,6 +289,13 @@ function IntarsioFaq() {
                     <p>If it doesn&apos;t, open <strong>My Museum</strong>, tap a work marked &ldquo;In the full game&rdquo;, then tap <strong>Restore purchase</strong>.</p>
                 </div>
             </details>
+            <details id="intarsio-faq-mac" className="gs-qa">
+                <summary>Can I play on both iPad and Mac?</summary>
+                <div className="gs-answer">
+                    <p>Yes. Buy the full game once and it opens on both, as long as you use the same Apple Account. If it doesn&apos;t open by itself, use <strong>Restore purchase</strong>.</p>
+                    <p>Your museum doesn&apos;t move between them: each device keeps its own progress. The Mac version needs macOS 14 or later.</p>
+                </div>
+            </details>
             <details id="intarsio-faq-price" className="gs-qa">
                 <summary>What&apos;s free, and what costs money?</summary>
                 <div className="gs-answer">
@@ -326,31 +333,32 @@ function IntarsioFaq() {
                 <summary>When do new works arrive?</summary>
                 <div className="gs-answer">
                     <p>Finish all three works, and the next three are ready from 4 o&apos;clock the next morning. If you miss a day, they wait for you.</p>
+                    <p>With the full game, you can also open any of the twelve from <strong>My Museum</strong> whenever you like.</p>
                 </div>
             </details>
             <details id="intarsio-faq-sound" className="gs-qa">
                 <summary>There&apos;s no sound</summary>
                 <div className="gs-answer">
-                    <p>Check that the iPad isn&apos;t in silent mode, then tap <strong>Suoni</strong> (Sounds) on the Home screen. The music also stays quiet while another app is playing.</p>
+                    <p>Check that your iPad isn&apos;t in silent mode, or that your Mac&apos;s volume is up. Then choose <strong>Suoni</strong> (Sounds) on the Home screen. The music also stays quiet while another app is playing.</p>
                 </div>
             </details>
             <details id="intarsio-faq-saves" className="gs-qa">
                 <summary>Will I lose my museum?</summary>
                 <div className="gs-answer">
-                    <p>The game saves after every move, and updates keep your museum. It&apos;s stored on your iPad, so deleting the game removes it. Your purchase isn&apos;t lost: you can restore it.</p>
+                    <p>The game saves after every move, and updates keep your museum. It&apos;s stored only on the iPad or Mac you play on, so deleting the game can remove it. Your purchase isn&apos;t lost: you can restore it.</p>
                 </div>
             </details>
             <details id="intarsio-faq-bug" className="gs-qa">
                 <summary>How do I report a bug?</summary>
                 <div className="gs-answer">
                     <p>Use the form below and tell us which work you were on, what you did and what you expected to happen. A screenshot or screen recording helps a lot.</p>
-                    <p>You&apos;ll find the game version in <strong>Settings → General → iPad Storage → Intarsio</strong>.</p>
+                    <p>You&apos;ll find the game version in <strong>Settings → General → iPad Storage → Intarsio</strong>, or on a Mac in <strong>Intarsio → About Intarsio</strong>.</p>
                 </div>
             </details>
             <details id="intarsio-faq-privacy" className="gs-qa">
                 <summary>What data does the game collect?</summary>
                 <div className="gs-answer">
-                    <p>None. Intarsio has no accounts, ads or analytics. It only saves your progress and settings on your own iPad.</p>
+                    <p>None. Intarsio has no accounts, ads or analytics. It only saves your progress and settings on your own iPad or Mac.</p>
                     <p>If you contact us, we use your email address only to reply to you, and keep your message privately so we can follow up. See the <a href="/games/intarsio/privacy">Intarsio Privacy Policy</a>.</p>
                 </div>
             </details>

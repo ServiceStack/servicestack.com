@@ -20,7 +20,7 @@ const featured: { id: GameId, badge: string, text: string, platforms: string }[]
     id: 'intarsio',
     badge: 'New game · Coming soon',
     text: 'Fit wooden blocks together, complete the masterpieces of Italy and hang them in your own museum. Six works and Classic are free, with no ads.',
-    platforms: 'iPad',
+    platforms: 'iPad · Mac',
   },
   {
     id: 'glass-tide',
