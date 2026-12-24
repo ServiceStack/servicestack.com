@@ -1,0 +1,75 @@
+/* Tidelight product page theme: the game's sunrise sea, deep teal water and warm light */
+
+@theme {
+  --font-tl-display: var(--font-tl-philosopher), Optima, Candara, serif;
+  --font-tl-body: var(--font-tl-figtree), system-ui, sans-serif;
+
+  --color-tl-ink: #06303d;
+  --color-tl-ink-2: #04222c;
+  --color-tl-foam: #f1faf7;
+  --color-tl-mist: #a9d0d2;
+  --color-tl-sun: #ffe9b0;
+}
+
+/* next/font defines its variables on .tl-page, so the font tokens must resolve there, not on :root */
+.tl-page {
+  --font-tl-display: var(--font-tl-philosopher), Optima, Candara, serif;
+  --font-tl-body: var(--font-tl-figtree), system-ui, sans-serif;
+  background: var(--color-tl-ink);
+  color: var(--color-tl-foam);
+  font-family: var(--font-tl-body);
+  overflow-x: clip;
+}
+.tl-page ::selection { background: #ffe9b055; color: #fff; }
+
+.tl-display { font-family: var(--font-tl-display); font-weight: 700; }
+.tl-lift { text-shadow: 0 1px 2px #06303d99, 0 2px 22px #06303db3; }
+
+/* The sea stays bright at the top and sinks into the page below */
+.tl-hero-veil { background: linear-gradient(180deg, #06303d8c 0%, #06303d4d 30%, #06303d33 60%, var(--color-tl-ink) 100%); }
+.tl-sea-veil { background: linear-gradient(180deg, var(--color-tl-ink) 0%, #04222c8c 12%, #04222c59 65%, var(--color-tl-ink) 100%); }
+.tl-sea { transition: opacity .9s ease; }
+
+/* Raised like the game's own buttons: a bright face on a solid lip */
+.tl-btn {
+  display: inline-flex; align-items: center; gap: .5rem; padding: .95rem 1.9rem; border-radius: 1.4rem;
+  font-family: var(--font-tl-display); font-size: 1.35rem; font-weight: 700; line-height: 1.2; color: var(--color-tl-ink);
+  background: linear-gradient(180deg, #fff, var(--color-tl-sun)); box-shadow: 0 6px 0 #a08f70, 0 16px 28px -6px #02151b99;
+  transition: transform .15s ease, box-shadow .15s ease;
+}
+.tl-btn:hover { transform: translateY(-1px); box-shadow: 0 7px 0 #a08f70, 0 18px 30px -6px #02151b99; }
+.tl-btn:active { transform: translateY(5px); box-shadow: 0 1px 0 #a08f70, 0 6px 12px -4px #02151b99; }
+
+.tl-tab {
+  padding: .7rem 1.25rem; border-radius: 1.1rem; font-family: var(--font-tl-display); font-size: 1.15rem; font-weight: 700;
+  color: var(--color-tl-foam); border: 1px solid #ffffff4d; background: #04222c99; transition: background .2s ease;
+}
+.tl-tab:hover { background: #04222ce6; }
+.tl-tab[aria-selected="true"] { color: var(--color-tl-ink); border-color: transparent; background: linear-gradient(180deg, #fff, var(--color-tl-sun)); }
+
+.tl-ipad {
+  padding: clamp(.45rem, 1.5vw, .95rem); border-radius: clamp(1.4rem, 3vw, 2rem); background: #0b0d10;
+  box-shadow: inset 0 0 0 1px #ffffff33, 0 0 0 1px #000, 0 50px 90px -40px #000;
+}
+
+.tl-panel { padding: 1.9rem; border-radius: 1.6rem; border: 1px solid #ffffff2e; background: #04222ccc; }
+.tl-panel-main { border-color: var(--color-tl-sun); background: #0a4a5ae6; }
+.tl-list { display: grid; gap: .7rem; font-size: 1.2rem; line-height: 1.5; }
+.tl-list li { position: relative; padding-left: 1.75rem; }
+.tl-list li::before { content: ""; position: absolute; left: 0; top: .42em; width: .85rem; height: .85rem; border-radius: .25rem; background: linear-gradient(160deg, #a5f2df, #35d6c0); }
+
+.tl-page a:focus-visible, .tl-page button:focus-visible { outline: 3px solid var(--color-tl-sun); outline-offset: 3px; }
+
+@keyframes tl-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+.tl-in { animation: tl-in .7s cubic-bezier(.2,.7,.2,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .tl-in { animation: none; }
+  .tl-btn, .tl-sea, .tl-tab { transition: none; }
+}
+
+/* Keep overscroll and the area behind the page dark */
+html:has(.tl-page), html:has(.tl-page) body { background: var(--color-tl-ink); color-scheme: dark; }

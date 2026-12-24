@@ -7,7 +7,8 @@ Guidance for Claude Code and other agents working in this repository.
 servicestack.com is a **fully static** marketing site for ServiceStack's products, built with Next.js 16 (App Router),
 React 19 and Tailwind CSS v4. The home page (`/`) is a hub of CTAs to mini sites hosted here, like the **Spell & Stone**
 game at `/games/spell-stone`, **Cortex Zero** at `/games/cortex-zero`, **Stormbreak Squadron** at
-`/games/stormbreak-squadron`, **Carte Diem** at `/games/carte-diem` and **Intarsio** at `/games/intarsio`, and to related sites like [servicestack.net](https://servicestack.net) and
+`/games/stormbreak-squadron`, **Carte Diem** at `/games/carte-diem`, **Intarsio** at `/games/intarsio` and **Tidelight** at
+`/games/tidelight`, and to related sites like [servicestack.net](https://servicestack.net) and
 [react-templates.net](https://react-templates.net).
 
 There is no backend: no API, auth, database or server runtime. Everything is exported to plain HTML/CSS/JS and
@@ -35,7 +36,8 @@ app/
 │   ├── cortex-zero/page.tsx # Cortex Zero mini site
 │   ├── stormbreak-squadron/page.tsx # Stormbreak Squadron mini site
 │   ├── carte-diem/          # Carte Diem mini site (page.tsx) and its own privacy policy (privacy/page.tsx)
-│   └── intarsio/            # Intarsio mini site (page.tsx) and its own privacy policy (privacy/page.tsx)
+│   ├── intarsio/            # Intarsio mini site (page.tsx) and its own privacy policy (privacy/page.tsx)
+│   └── tidelight/           # Tidelight mini site (page.tsx) and its own privacy policy (privacy/page.tsx)
 ├── spell-stone/, cortex-zero/ # Redirect stubs: the mini sites' old URLs forward to /games/* (components/redirect.tsx)
 ├── icon.png, apple-icon.png # Favicons (game icon), picked up automatically by Next.js
 components/spell-stone/
@@ -62,6 +64,9 @@ public/img/carte-diem/       # Game art, court cards and landscape 4:3 iPad capt
 components/intarsio/          # Intarsio mini site (data.ts, sections.tsx, museum room picker, gallery)
 styles/intarsio.css          # Its theme tokens (it-*: ink/ivory/mist/gold, lapis and walnut surfaces), Cinzel + EB Garamond
 public/img/intarsio/         # Framed works, study textures and landscape 4:3 iPad captures (game repo: store/screenshots)
+components/tidelight/         # Tidelight mini site (data.ts, sections.tsx, sea picker, gallery)
+styles/tidelight.css         # Its theme tokens (tl-*: ink/foam/mist/sun), Philosopher + Figtree
+public/img/tidelight/        # The five seas, board tiles and landscape 4:3 captures (game repo README: -size, -snap)
 public/img/hub/              # Card art for the home hub
 .github/workflows/deploy.yml # Build + deploy to GitHub Pages on push to main
 ```

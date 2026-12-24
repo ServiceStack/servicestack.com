@@ -23,6 +23,12 @@ const featured: { id: GameId, badge: string, text: string, platforms: string }[]
     platforms: 'iPad',
   },
   {
+    id: 'tidelight',
+    badge: 'New game · Coming soon',
+    text: 'A block puzzle in sea glass. Fill rows, columns and pools, collect jewels and sail across five seas. The first 20 levels are free, with no ads.',
+    platforms: 'iPad · Mac',
+  },
+  {
     id: 'cortex-zero',
     badge: 'New game · Free on desktop',
     text: 'A neo-noir real-time tactics and stealth game. Lead four resurrected Enforcers through a rain-soaked megacity and sever the Chime.',

@@ -5,7 +5,7 @@
 export const ASSETS = '/img/games'
 export const CONTACT = 'team@servicestack.net'
 
-export type GameId = 'spell-stone' | 'cortex-zero' | 'stormbreak-squadron' | 'carte-diem' | 'intarsio'
+export type GameId = 'spell-stone' | 'cortex-zero' | 'stormbreak-squadron' | 'carte-diem' | 'intarsio' | 'tidelight'
 
 export type SupportedGame = {
     id: GameId
@@ -26,6 +26,8 @@ export const games: SupportedGame[] = [
       devices: ['iPad', 'Mac', 'Other'] },
     { id: 'intarsio', name: 'Intarsio', genre: 'Wooden puzzles, Italian art', status: 'Coming soon',
       devices: ['iPad', 'Other'] },
+    { id: 'tidelight', name: 'Tidelight', genre: 'Sea glass block puzzle', status: 'Coming soon',
+      devices: ['iPad', 'Mac', 'Other'] },
 ]
 
 export const topics = ['Gameplay help', 'Bug or crash', 'Purchase or restore', 'Saves and progress', 'Feedback and ideas', 'Something else']

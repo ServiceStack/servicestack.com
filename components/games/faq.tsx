@@ -358,10 +358,97 @@ function IntarsioFaq() {
     )
 }
 
+function TidelightFaq() {
+    return (
+        <>
+            <details id="tidelight-faq-restore" className="gs-qa">
+                <summary>How do I restore the full game?</summary>
+                <div className="gs-answer">
+                    <p>Sign in to the App Store with the Apple Account you bought it with and connect to the internet. The full game normally unlocks by itself.</p>
+                    <p>If it doesn&apos;t, open <strong>Settings</strong> on the main menu and tap <strong>Restore</strong>. One purchase covers both iPad and Mac.</p>
+                </div>
+            </details>
+            <details id="tidelight-faq-price" className="gs-qa">
+                <summary>What&apos;s free, and what costs money?</summary>
+                <div className="gs-answer">
+                    <p>Voyage levels 1 to 20 are free on every difficulty, along with every daily tide and one new Endless game a day. One payment unlocks every Voyage level and lets you play Endless as often as you like.</p>
+                    <p>There are no subscriptions or ads.</p>
+                </div>
+            </details>
+            <details id="tidelight-faq-charged" className="gs-qa">
+                <summary>I was charged but the game is still locked</summary>
+                <div className="gs-answer">
+                    <p>Purchases sometimes wait for approval (for example <em>Ask to Buy</em>) or finish after a dropped connection. Reopen the game while online and it checks for your purchase. If it&apos;s still locked, try <strong>Restore</strong> in Settings, then send us a message below.</p>
+                    <p>Payments and refunds are handled by Apple. To request a refund, visit <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
+                </div>
+            </details>
+            <details id="tidelight-faq-play" className="gs-qa">
+                <summary>How do I play?</summary>
+                <div className="gs-answer">
+                    <p>Drag glass from the tray onto the board. Fill a whole row, a whole column or a whole outlined pool and it washes away. Clear what the counters ask for to finish the level.</p>
+                    <p>There&apos;s a full guide under <strong>How to play</strong> on the main menu.</p>
+                </div>
+            </details>
+            <details id="tidelight-faq-algae" className="gs-qa">
+                <summary>I covered the algae, but it&apos;s still there</summary>
+                <div className="gs-answer">
+                    <p>Covering algae isn&apos;t enough. It lifts when the whole row, column or pool it sits in is full. Follow the outlines to see where each pool ends: many aren&apos;t square.</p>
+                </div>
+            </details>
+            <details id="tidelight-faq-fit" className="gs-qa">
+                <summary>Why won&apos;t a piece go where I drop it?</summary>
+                <div className="gs-answer">
+                    <p>Every square under the piece has to be an empty square on the board. Any that are in the way are marked with a red cross. It&apos;s fine for a piece to cross the outlines of the pools.</p>
+                </div>
+            </details>
+            <details id="tidelight-faq-save" className="gs-qa">
+                <summary>What is the dashed box for?</summary>
+                <div className="gs-answer">
+                    <p>It holds one piece for later. Drag an awkward piece into it, and play it from there when there&apos;s room. You can save another once it&apos;s been played.</p>
+                </div>
+            </details>
+            <details id="tidelight-faq-keys" className="gs-qa">
+                <summary>Can I play with a keyboard?</summary>
+                <div className="gs-answer">
+                    <p>Yes. Press <strong>1</strong> to <strong>3</strong> to pick up a piece or <strong>4</strong> for the saved one, move it with the arrow keys and press <strong>Return</strong> to drop it. <strong>Esc</strong> lets go, <strong>Z</strong> undoes, <strong>H</strong> gives a hint and <strong>N</strong> brings new pieces.</p>
+                </div>
+            </details>
+            <details id="tidelight-faq-sound" className="gs-qa">
+                <summary>There&apos;s no sound</summary>
+                <div className="gs-answer">
+                    <p>Check the volume and, on an iPad, that silent mode is off. Then check that <strong>Music and surf</strong> and <strong>Sound effects</strong> are on in the game&apos;s Settings.</p>
+                </div>
+            </details>
+            <details id="tidelight-faq-saves" className="gs-qa">
+                <summary>Will I lose my progress?</summary>
+                <div className="gs-answer">
+                    <p>The game saves after every move, and updates keep your progress. It&apos;s stored on your device, so deleting the game from an iPad removes it. Your purchase isn&apos;t lost: you can restore it.</p>
+                    <p>Progress doesn&apos;t move between iPad and Mac yet, so each keeps its own.</p>
+                </div>
+            </details>
+            <details id="tidelight-faq-bug" className="gs-qa">
+                <summary>How do I report a bug?</summary>
+                <div className="gs-answer">
+                    <p>Use the form below and tell us the level and difficulty, what you did and what you expected to happen. A screenshot or screen recording helps a lot.</p>
+                    <p>You&apos;ll find the game version on iPad in <strong>Settings → General → iPad Storage → Tidelight</strong>, and on a Mac in <strong>Tidelight → About Tidelight</strong>.</p>
+                </div>
+            </details>
+            <details id="tidelight-faq-privacy" className="gs-qa">
+                <summary>What data does the game collect?</summary>
+                <div className="gs-answer">
+                    <p>None. Tidelight has no accounts, ads or analytics. It only saves your progress and settings on your own device.</p>
+                    <p>If you contact us, we use your email address only to reply to you, and keep your message privately so we can follow up. See the <a href="/games/tidelight/privacy">Tidelight Privacy Policy</a>.</p>
+                </div>
+            </details>
+        </>
+    )
+}
+
 export const faqs: Record<GameId, () => React.ReactNode> = {
     'spell-stone': SpellStoneFaq,
     'cortex-zero': CortexZeroFaq,
     'stormbreak-squadron': StormbreakSquadronFaq,
     'carte-diem': CarteDiemFaq,
     'intarsio': IntarsioFaq,
+    'tidelight': TidelightFaq,
 }
