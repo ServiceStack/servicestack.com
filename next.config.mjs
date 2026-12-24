@@ -12,6 +12,10 @@ const nextConfig = {
     },
     // Keep clean URLs without trailing slashes (GitHub Pages serves /page from page.html)
     trailingSlash: false,
+    experimental: {
+        // Have Next.js prompt coding agents to upgrade when a security advisory affects the installed version
+        agentUpgrade: 'security',
+    },
 }
 
 export default nextConfig
