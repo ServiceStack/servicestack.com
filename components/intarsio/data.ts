@@ -12,13 +12,11 @@ export type Work = {
     fact: string
     /** One of the first six works */
     free: boolean
-    /** Portraits whose museums license their photographs are named here but not pictured */
-    pictured: boolean
 }
 export type Room = { id: string, italian: string, english: string, text: string, works: Work[] }
 
-const work = (id: string, italian: string, title: string, by: string, fact: string, free = false, pictured = true): Work =>
-    ({ id, italian, title, by, fact, free, pictured })
+const work = (id: string, italian: string, title: string, by: string, fact: string, free = false): Work =>
+    ({ id, italian, title, by, fact, free })
 
 // The museum's rooms, in the game's order
 export const rooms: Room[] = [
@@ -44,18 +42,18 @@ export const rooms: Room[] = [
         id: 'paintings', italian: 'Dipinti', english: 'Paintings',
         text: 'Here each block carries a piece of the painting, so the picture grows as you play.',
         works: [
-            work('venere', 'La nascita di Venere', 'The Birth of Venus', 'Sandro Botticelli, c. 1485', 'It was painted on canvas when wooden panels were still common.', true),
+            work('sanmarco', 'Piazza San Marco', 'Saint Mark’s Square', 'Canaletto, late 1720s', 'Canaletto gave the bell tower fewer windows than it has, and made the flagstaffs taller.', true),
             work('atene', 'La scuola di Atene', 'The School of Athens', 'Raphael, 1509–11', 'Plato, at the centre, is often said to have Leonardo’s face.'),
             work('gioconda', 'La Gioconda', 'Mona Lisa', 'Leonardo da Vinci, begun c. 1503', 'Stolen in 1911 by an Italian, it was recovered in Florence in 1913.'),
         ],
     },
     {
         id: 'people', italian: 'Personaggi', english: 'People',
-        text: 'Three great Italians, in portraits from their own time or soon after.',
+        text: 'Three great Italians: Dante as Botticelli painted him, and two new portraits in inlaid wood.',
         works: [
             work('dante', 'Dante Alighieri', 'Dante Alighieri', 'Sandro Botticelli, c. 1495', 'Exiled from Florence in 1302, Dante never returned.', true),
-            work('leonardo', 'Leonardo da Vinci', 'Leonardo da Vinci', 'Attributed to Francesco Melzi, c. 1515–18', 'Leonardo wrote many of his notes in mirror writing.', true, false),
-            work('galileo', 'Galileo Galilei', 'Galileo Galilei', 'Justus Sustermans, c. 1639', 'In 1610 he found four moons circling Jupiter.', false, false),
+            work('leonardo', 'Leonardo da Vinci', 'Leonardo da Vinci', 'Artist and inventor, 1452–1519', 'Leonardo wrote many of his notes in mirror writing.', true),
+            work('galileo', 'Galileo Galilei', 'Galileo Galilei', 'Astronomer, 1564–1642', 'In 1610 he found four moons circling Jupiter.'),
         ],
     },
 ]

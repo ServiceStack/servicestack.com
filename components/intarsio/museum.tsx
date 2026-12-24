@@ -37,11 +37,7 @@ export default function Museum() {
                     {room.works.map(w => (
                         <li key={w.id} className="flex flex-col items-center text-center">
                             <div className="flex w-full items-end justify-center md:h-96">
-                                {w.pictured
-                                    ? <img src={workUrl(w.id)} alt={w.title} className="it-gilt max-h-96 w-auto max-w-full" />
-                                    : <div className="it-gilt it-lapis grid aspect-[4/5] h-80 max-w-full place-items-center p-6">
-                                        <span className="it-display it-gold text-2xl leading-snug">{w.italian}<span className="mt-3 block font-[family-name:var(--font-it-body)] text-lg italic tracking-normal">Waiting for you in the game</span></span>
-                                    </div>}
+                                <img src={workUrl(w.id)} alt={w.title} className="it-gilt max-h-96 w-auto max-w-full" />
                             </div>
                             <h3 className="it-display mt-7 text-2xl text-it-ivory">{w.italian}</h3>
                             <p className="mt-1 text-lg italic text-it-mist">{w.title === w.italian ? w.by : `${w.title} · ${w.by}`}</p>
