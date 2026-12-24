@@ -6,8 +6,8 @@ Guidance for Claude Code and other agents working in this repository.
 
 servicestack.com is a **fully static** marketing site for ServiceStack's products, built with Next.js 16 (App Router),
 React 19 and Tailwind CSS v4. The home page (`/`) is a hub of CTAs to mini sites hosted here, like the **Spell & Stone**
-game at `/games/spell-stone`, **Cortex Zero** at `/games/cortex-zero` and **Stormbreak Squadron** at
-`/games/stormbreak-squadron`, and to related sites like [servicestack.net](https://servicestack.net) and
+game at `/games/spell-stone`, **Cortex Zero** at `/games/cortex-zero`, **Stormbreak Squadron** at
+`/games/stormbreak-squadron` and **Carte Diem** at `/games/carte-diem`, and to related sites like [servicestack.net](https://servicestack.net) and
 [react-templates.net](https://react-templates.net).
 
 There is no backend: no API, auth, database or server runtime. Everything is exported to plain HTML/CSS/JS and
@@ -33,7 +33,8 @@ app/
 │   ├── (support)/           # Route group: /games, /games/support, /games/privacy share its layout (nav + footer)
 │   ├── spell-stone/page.tsx # Spell & Stone mini site (fonts, SEO/OG metadata, section order), outside that layout
 │   ├── cortex-zero/page.tsx # Cortex Zero mini site
-│   └── stormbreak-squadron/page.tsx # Stormbreak Squadron mini site
+│   ├── stormbreak-squadron/page.tsx # Stormbreak Squadron mini site
+│   └── carte-diem/          # Carte Diem mini site (page.tsx) and its own privacy policy (privacy/page.tsx)
 ├── spell-stone/, cortex-zero/ # Redirect stubs: the mini sites' old URLs forward to /games/* (components/redirect.tsx)
 ├── icon.png, apple-icon.png # Favicons (game icon), picked up automatically by Next.js
 components/spell-stone/
@@ -54,6 +55,9 @@ public/img/cortex-zero/      # Cortex Zero art and in-engine screenshots (game r
 components/stormbreak-squadron/ # Stormbreak Squadron mini site (data.ts, sections.tsx, theatre picker, gallery)
 styles/stormbreak-squadron.css # Its theme tokens (sb-*: ink/sky/mist/gold/blue/reef/red), Russo One + Saira
 public/img/stormbreak-squadron/ # Briefing art, boss cards and portrait 3:4 iPad captures (game repo: tools/appstore-screenshots.sh)
+components/carte-diem/        # Carte Diem mini site (data.ts, sections.tsx, game picker, gallery)
+styles/carte-diem.css        # Its theme tokens (cd-*: ink/ivory/mist/gold), Libre Baskerville + Figtree
+public/img/carte-diem/       # Game art, court cards and landscape 4:3 iPad captures (from the game repo and its iPad build)
 public/img/hub/              # Card art for the home hub
 .github/workflows/deploy.yml # Build + deploy to GitHub Pages on push to main
 ```

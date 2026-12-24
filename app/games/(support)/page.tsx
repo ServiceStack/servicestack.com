@@ -4,12 +4,18 @@ import { cardUrl, GameId, games, iconUrl } from "@/components/games/data"
 
 export const metadata: Metadata = {
   title: 'Games · ServiceStack',
-  description: 'Games made by the team behind ServiceStack: Cortex Zero, Stormbreak Squadron and Spell & Stone.',
+  description: 'Games made by the team behind ServiceStack: Carte Diem, Cortex Zero, Stormbreak Squadron and Spell & Stone.',
   alternates: { canonical: '/games' },
 }
 
 // Featured in the same order and words as the home page
 const featured: { id: GameId, badge: string, text: string, platforms: string }[] = [
+  {
+    id: 'carte-diem',
+    badge: 'New game · Coming soon',
+    text: 'Eight timeless card games on one beautiful table, from Solitaire and FreeCell to Hearts and Gin Rummy. Four are free, with no ads.',
+    platforms: 'iPad · Mac',
+  },
   {
     id: 'cortex-zero',
     badge: 'New game · Free on desktop',

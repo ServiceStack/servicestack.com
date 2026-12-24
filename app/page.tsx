@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Inter } from 'next/font/google'
-import { ArrowRight, ArrowUpRight, Plane, Radio, Sparkles } from "lucide-react"
+import { ArrowRight, ArrowUpRight, Plane, Radio, Spade, Sparkles } from "lucide-react"
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
 
@@ -68,6 +68,7 @@ export default function Home() {
           <span className="text-xl font-bold tracking-tight text-white">ServiceStack</span>
         </Link>
         <nav aria-label="Sites" className="flex items-center gap-1 text-sm font-medium">
+          <Link href="/games/carte-diem" className="hidden rounded-full px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white sm:inline-block">Carte Diem</Link>
           <Link href="/games/spell-stone" className="hidden rounded-full px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white sm:inline-block">Spell &amp; Stone</Link>
           <Link href="/games/cortex-zero" className="hidden rounded-full px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white sm:inline-block">Cortex Zero</Link>
           <Link href="/games/stormbreak-squadron" className="hidden rounded-full px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white lg:inline-block">Stormbreak Squadron</Link>
@@ -89,9 +90,35 @@ export default function Home() {
           </p>
         </section>
 
+        {/* Featured: Carte Diem */}
+        <Link href="/games/carte-diem" aria-label="Carte Diem: explore the game"
+              className="group relative block overflow-hidden rounded-[2rem] shadow-2xl shadow-black/60 ring-1 ring-amber-200/15 transition-all duration-500 hover:ring-amber-200/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-amber-200">
+          <div className="relative aspect-[4/5] sm:aspect-[16/10] lg:aspect-[21/9]">
+            {/* The golden spade ends the wave of cards on the right, clear of the copy */}
+            <div className="absolute inset-0 overflow-hidden bg-[#07110e] lg:left-[32%]">
+              <img src="/img/carte-diem/art/solitaire.webp" alt=""
+                   className="absolute inset-0 h-full w-full object-cover object-[70%_60%] transition-transform duration-[1.5s] ease-out group-hover:scale-105" />
+            </div>
+            <div className="absolute inset-0 bg-gradient-to-t from-[#07110e] via-[#07110e]/50 to-transparent lg:bg-gradient-to-r lg:from-[#07110e] lg:from-[32%] lg:via-[#07110e]/40 lg:via-[44%] lg:to-transparent lg:to-[60%]" />
+            <div className="absolute inset-x-0 bottom-0 p-6 sm:p-10 lg:inset-y-0 lg:right-auto lg:flex lg:max-w-md lg:flex-col lg:justify-center lg:p-12">
+              <p className="inline-flex w-fit items-center gap-2 rounded-full border border-amber-200/30 bg-black/40 px-3 py-1 text-xs font-bold uppercase tracking-[0.2em] text-amber-200 backdrop-blur">
+                <Spade className="h-3.5 w-3.5" /> New game · Coming soon
+              </p>
+              <h2 className="mt-4 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">Carte Diem</h2>
+              <p className="mt-4 max-w-md text-base leading-relaxed text-slate-200 sm:text-lg">
+                Eight timeless card games on one beautiful table, from Solitaire and FreeCell to Hearts and Gin Rummy. Four are free, with no ads.
+              </p>
+              <p className="mt-2 text-sm font-medium text-slate-400">iPad · Mac</p>
+              <span className="mt-7 inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-b from-amber-100 to-amber-400 px-6 py-3 font-bold text-amber-950 shadow-lg shadow-amber-400/30 transition-transform group-hover:translate-x-1">
+                Explore the game <ArrowRight className="h-4 w-4" />
+              </span>
+            </div>
+          </div>
+        </Link>
+
         {/* Featured: Cortex Zero */}
         <Link href="/games/cortex-zero" aria-label="Cortex Zero: explore the game"
-              className="group relative block overflow-hidden rounded-[2rem] shadow-2xl shadow-black/60 ring-1 ring-cyan-300/15 transition-all duration-500 hover:ring-cyan-300/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">
+              className="mt-8 group relative block overflow-hidden rounded-[2rem] shadow-2xl shadow-black/60 ring-1 ring-cyan-300/15 transition-all duration-500 hover:ring-cyan-300/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-cyan-300">
           <div className="relative aspect-[4/5] sm:aspect-[16/10] lg:aspect-[21/9]">
             {/* The squad stands on the right of the key art, clear of the copy */}
             <div className="absolute inset-0 overflow-hidden bg-[#070a12] lg:left-[24%]">
@@ -201,7 +228,8 @@ export default function Home() {
         <div className="mx-auto flex max-w-7xl flex-col items-center justify-between gap-4 px-4 py-8 text-sm text-slate-500 sm:flex-row sm:px-6 lg:px-8"
              style={{ paddingBottom: 'calc(2rem + env(safe-area-inset-bottom, 0px))' }}>
           <p>&copy; {new Date().getFullYear()} ServiceStack Inc.</p>
-          <nav aria-label="Footer" className="flex gap-6">
+          <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-6 gap-y-2">
+            <Link href="/games/carte-diem" className="hover:text-slate-300">Carte Diem</Link>
             <Link href="/games/spell-stone" className="hover:text-slate-300">Spell &amp; Stone</Link>
             <Link href="/games/cortex-zero" className="hover:text-slate-300">Cortex Zero</Link>
             <Link href="/games/stormbreak-squadron" className="hover:text-slate-300">Stormbreak Squadron</Link>

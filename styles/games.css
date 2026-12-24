@@ -29,6 +29,9 @@
 .gs-page [data-game="stormbreak-squadron"], .gs-page[data-game="stormbreak-squadron"], .gs-page:has(#game-stormbreak-squadron:checked) {
     --accent: #ffc23a; --accent-2: #e99a12; --accent-ink: #3a2200; --accent-glow: rgba(58, 168, 255, .32);
 }
+.gs-page [data-game="carte-diem"], .gs-page[data-game="carte-diem"], .gs-page:has(#game-carte-diem:checked) {
+    --accent: #e9c77a; --accent-2: #c4923f; --accent-ink: #2a1c05; --accent-glow: rgba(52, 160, 115, .36);
+}
 
 html:has(.gs-page) { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: #0b0c12; color-scheme: dark; }
 .gs-page {
@@ -68,6 +71,8 @@ html:has(.gs-page) { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; ba
 .gs-lede { max-width: 600px; margin: 18px auto 0; color: var(--muted); font-size: clamp(17px, 2vw, 20px); }
 
 .gs-picker { margin: clamp(32px, 5vw, 52px) 0 0; padding: 0; border: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 340px), 1fr)); gap: 20px; text-align: left; }
+/* Two by two, so four games never leave one on its own */
+@media (min-width: 760px) { .gs-picker { grid-template-columns: repeat(2, 1fr); } }
 .gs-game {
     position: relative; isolation: isolate;
     display: flex; flex-direction: column; justify-content: flex-end;

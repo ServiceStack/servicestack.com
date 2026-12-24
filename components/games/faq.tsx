@@ -203,8 +203,85 @@ function StormbreakSquadronFaq() {
     )
 }
 
+function CarteDiemFaq() {
+    return (
+        <>
+            <details id="carte-diem-faq-restore" className="gs-qa">
+                <summary>How do I restore my games?</summary>
+                <div className="gs-answer">
+                    <p>Tap <strong>Restore Purchases</strong> at the bottom left of the screen where you choose a game. Make sure
+                        you&apos;re signed in to the App Store with the same Apple Account you bought them with.</p>
+                    <p>Purchases belong to your Apple Account, so a game bought on iPad also opens on your Mac, and the other way round.</p>
+                </div>
+            </details>
+            <details id="carte-diem-faq-price" className="gs-qa">
+                <summary>What&apos;s free, and what costs money?</summary>
+                <div className="gs-answer">
+                    <p><strong>Solitaire, FreeCell, Spider and Hearts</strong> are free, with every level. <strong>TriPeaks, Pyramid,
+                        Spades and Gin Rummy</strong> each give you a free first deal. After that they cost $1.99 each, or $4.99 for
+                        <strong> All Games</strong>, which includes any games we add later. Prices vary by country.</p>
+                    <p>These are one-time purchases. There are no subscriptions, coins or ads.</p>
+                </div>
+            </details>
+            <details id="carte-diem-faq-charged" className="gs-qa">
+                <summary>I was charged but the game is still locked</summary>
+                <div className="gs-answer">
+                    <p>Purchases sometimes wait for approval (for example <em>Ask to Buy</em>) or finish after a dropped connection. Reopen
+                        the app while online: it checks for completed purchases and unlocks them. If the game is still locked, try
+                        <strong> Restore Purchases</strong>, then send us a message below.</p>
+                    <p>Payments and refunds are handled by Apple. To request a refund, visit <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
+                </div>
+            </details>
+            <details id="carte-diem-faq-hard" className="gs-qa">
+                <summary>It&apos;s too hard. Can I make it easier?</summary>
+                <div className="gs-answer">
+                    <p>Tap the level name, next to <strong>Games</strong> at the bottom left, and choose <strong>Easy</strong>. In the solitaire
+                        games this deals a new game, and <strong>Undo</strong> brings your old one back. In Hearts, Spades and Gin Rummy the
+                        others play more gently from their next card.</p>
+                    <p><strong>Hint</strong> suggests a move in every game, and <strong>How to Play</strong> in the &ldquo;…&rdquo; menu explains the rules.</p>
+                </div>
+            </details>
+            <details id="carte-diem-faq-winnable" className="gs-qa">
+                <summary>Can every deal be won?</summary>
+                <div className="gs-answer">
+                    <p>In FreeCell, Spider, TriPeaks and Pyramid, yes. In Solitaire, every Easy, Medium and Hard deal can be won, but
+                        <strong> Expert</strong> deals are completely random, and some can&apos;t be.</p>
+                    <p>A winnable deal can still be lost along the way. The game tells you when no moves are left, and you can undo as far
+                        back as you like.</p>
+                </div>
+            </details>
+            <details id="carte-diem-faq-saves" className="gs-qa">
+                <summary>Will I lose my game if I leave?</summary>
+                <div className="gs-answer">
+                    <p>No. Every game is saved after each move, so you can switch games or close the app and carry on later. Saved games
+                        stay on your device and don&apos;t move between your iPad and your Mac.</p>
+                </div>
+            </details>
+            <details id="carte-diem-faq-bug" className="gs-qa">
+                <summary>How do I report a bug?</summary>
+                <div className="gs-answer">
+                    <p>Use the form below and tell us which game and level you were playing, what you did and what you expected to happen.
+                        A screenshot or screen recording helps a lot. In FreeCell, please include the deal number at the bottom of the screen.</p>
+                    <p>On Mac, the app version is under <strong>Carte Diem → About Carte Diem</strong>. On iPad, look in <strong>Settings →
+                        General → iPad Storage → Carte Diem</strong>.</p>
+                </div>
+            </details>
+            <details id="carte-diem-faq-privacy" className="gs-qa">
+                <summary>What data does the app collect?</summary>
+                <div className="gs-answer">
+                    <p>None. Carte Diem has no accounts, ads, analytics or online features. It only writes its saved games and settings to
+                        your own device.</p>
+                    <p>If you contact us, we use your email address only to reply to you, and keep your message privately so we can follow
+                        up. See the <a href="/games/carte-diem/privacy">Carte Diem Privacy Policy</a>.</p>
+                </div>
+            </details>
+        </>
+    )
+}
+
 export const faqs: Record<GameId, () => React.ReactNode> = {
     'spell-stone': SpellStoneFaq,
     'cortex-zero': CortexZeroFaq,
     'stormbreak-squadron': StormbreakSquadronFaq,
+    'carte-diem': CarteDiemFaq,
 }

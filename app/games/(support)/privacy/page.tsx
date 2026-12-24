@@ -15,7 +15,7 @@ export const metadata: Metadata = {
   },
 }
 
-const updated = 'October 29, 2026'
+const updated = 'December 24, 2026'
 
 export default function GamesPrivacyPage() {
   return (
@@ -43,7 +43,7 @@ export default function GamesPrivacyPage() {
       </section>
       <section>
         <h2>In-app purchases</h2>
-        <p>Where a game offers an optional in-app purchase on iPhone or iPad, such as <strong>Unlock Full Game</strong>, it&apos;s handled entirely by Apple through the App Store. We never see your payment details or Apple ID. The game only asks Apple whether the purchase has been made, so it can unlock it. Apple&apos;s handling of purchases is covered by the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
+        <p>Where a game offers an optional in-app purchase on iPhone, iPad or Mac, such as <strong>Unlock Full Game</strong>, it&apos;s handled entirely by Apple through the App Store. We never see your payment details or Apple ID. The game only asks Apple whether the purchase has been made, so it can unlock it. Apple&apos;s handling of purchases is covered by the <a href="https://www.apple.com/legal/privacy/">Apple Privacy Policy</a>.</p>
       </section>
       <section>
         <h2>No online features</h2>

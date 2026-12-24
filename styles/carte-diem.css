@@ -1,0 +1,93 @@
+/* Carte Diem product page theme: the app's green-black cloth, ivory cards and gold */
+
+@theme {
+  --font-cd-display: var(--font-libre-baskerville), Baskerville, Georgia, serif;
+  --font-cd-body: var(--font-figtree), "Figtree", system-ui, sans-serif;
+
+  --color-cd-ink: #07110e;
+  --color-cd-ink-2: #0b1a15;
+  --color-cd-ivory: #fbf6e9;
+  --color-cd-mist: #9fb0a6;
+  --color-cd-gold: #e9c77a;
+}
+
+/* next/font defines its variables on .cd-page, so the font tokens must resolve there, not on :root */
+.cd-page {
+  --font-cd-display: var(--font-libre-baskerville), Baskerville, Georgia, serif;
+  --font-cd-body: var(--font-figtree), "Figtree", system-ui, sans-serif;
+  background: var(--color-cd-ink);
+  color: var(--color-cd-ivory);
+  font-family: var(--font-cd-body);
+  overflow-x: clip;
+}
+.cd-page ::selection { background: #e9c77a55; color: #fff; }
+
+.cd-display { font-family: var(--font-cd-display); letter-spacing: -.01em; }
+
+.cd-gold {
+  background: linear-gradient(180deg, #fff3d0 0%, #efcf86 50%, #c4923f 100%);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+  /* Room for descenders, which background-clip would otherwise cut off */
+  padding-bottom: .12em; margin-bottom: -.12em;
+}
+
+.cd-eyebrow { font-family: var(--font-cd-display); font-style: italic; font-size: 1.1rem; color: var(--color-cd-gold); }
+
+/* The sunburst from the app icon and card backs, rising behind the page */
+.cd-rays {
+  background: repeating-conic-gradient(from 0deg at 50% 62%, #e9c77a12 0deg 3deg, transparent 3deg 9deg),
+    radial-gradient(ellipse at 50% 55%, #1c5a42 0%, #0d2b20 38%, transparent 72%);
+  -webkit-mask-image: radial-gradient(ellipse at 50% 55%, #000 25%, transparent 78%);
+  mask-image: radial-gradient(ellipse at 50% 55%, #000 25%, transparent 78%);
+}
+
+.cd-ipad {
+  padding: clamp(.45rem, 1.5vw, .95rem);
+  border-radius: clamp(1.4rem, 3vw, 2rem);
+  background: #0a0b0c;
+  box-shadow: inset 0 0 0 1px #ffffff2e, 0 0 0 1px #000, 0 50px 90px -40px #000, 0 0 90px -30px #e9c77a55;
+}
+.cd-frame { border: 1px solid #e9c77a4d; border-radius: 12px; box-shadow: 0 40px 80px -30px #000; }
+
+.cd-btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: .5rem;
+  padding: .85rem 1.7rem; border-radius: 9999px; font-weight: 600; color: #2a1c05;
+  background: linear-gradient(180deg, #f8e2ab, #dcb35c);
+  box-shadow: inset 0 1px 0 #fff8, 0 12px 30px -12px #e9c77a99;
+  transition: transform .2s ease, filter .2s ease;
+}
+.cd-btn:hover { transform: translateY(-2px); filter: brightness(1.06); }
+
+/* A court card: ivory, with the rank in the corner like the app's faces */
+.cd-card {
+  position: relative; display: flex; align-items: flex-end; aspect-ratio: 5 / 7; overflow: hidden;
+  border-radius: 8%/6%; background: #fdf9ee; box-shadow: 0 18px 34px -18px #000;
+  transition: transform .4s cubic-bezier(.2,.7,.2,1);
+}
+.cd-card:hover { transform: translateY(-8px) rotate(-1.5deg); }
+.cd-card img { width: 100%; height: auto; mix-blend-mode: multiply; }
+.cd-card-corner {
+  position: absolute; left: 7%; top: 4%; z-index: 1; display: grid; justify-items: center;
+  font-family: var(--font-cd-display); font-weight: 700; font-size: clamp(1.1rem, 2vw, 1.6rem); line-height: 1;
+}
+.cd-card-corner span { font-size: .85em; }
+
+.cd-plan { padding: 1.9rem; border-radius: 1.1rem; background: #0a1713e6; border: 1px solid #e9c77a33; }
+.cd-plan-main { border-color: #e9c77a; box-shadow: 0 0 60px -20px #e9c77a88; }
+
+.cd-page a:focus-visible, .cd-page button:focus-visible { outline: 2px solid var(--color-cd-gold); outline-offset: 3px; }
+
+@keyframes cd-in {
+  from { opacity: 0; transform: translateY(16px); }
+  to { opacity: 1; transform: none; }
+}
+.cd-in { animation: cd-in .7s cubic-bezier(.2,.7,.2,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .cd-in { animation: none; }
+  .cd-card, .cd-btn { transition: none; }
+  .cd-card:hover, .cd-btn:hover { transform: none; }
+}
+
+/* Keep overscroll and the area behind the page dark */
+html:has(.cd-page), html:has(.cd-page) body { background: var(--color-cd-ink); color-scheme: dark; }
