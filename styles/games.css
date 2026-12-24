@@ -35,7 +35,7 @@
 .gs-page [data-game="intarsio"], .gs-page[data-game="intarsio"], .gs-page:has(#game-intarsio:checked) {
     --accent: #e3b355; --accent-2: #b98a3c; --accent-ink: #2a1705; --accent-glow: rgba(70, 120, 210, .36);
 }
-.gs-page [data-game="tidelight"], .gs-page[data-game="tidelight"], .gs-page:has(#game-tidelight:checked) {
+.gs-page [data-game="glass-tide"], .gs-page[data-game="glass-tide"], .gs-page:has(#game-glass-tide:checked) {
     --accent: #ffe0a0; --accent-2: #35d6c0; --accent-ink: #06303d; --accent-glow: rgba(54, 205, 187, .36);
 }
 

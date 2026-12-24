@@ -3,11 +3,11 @@ import { ASSETS, difficulties, prizes, seaUrl, shotUrl, tileUrl } from "./data"
 
 export function Hero() {
     return (
-        <section id="top" className="relative isolate overflow-hidden pt-28 sm:pt-36" aria-label="Tidelight">
+        <section id="top" className="relative isolate overflow-hidden pt-28 sm:pt-36" aria-label="Glass Tide">
             <img src={seaUrl('coral')} alt="" fetchPriority="high" className="absolute inset-0 -z-20 h-full w-full object-cover" />
             <div className="tl-hero-veil absolute inset-0 -z-10" aria-hidden="true" />
             <div className="mx-auto max-w-5xl px-4 text-center sm:px-6">
-                <h1 className="tl-in tl-display tl-lift text-[clamp(4rem,15vw,9.5rem)] leading-[.95] tracking-[-.02em]">Tidelight</h1>
+                <h1 className="tl-in tl-display tl-lift text-[clamp(4rem,15vw,9.5rem)] leading-[.95] tracking-[-.02em]">Glass Tide</h1>
                 <p className="tl-in tl-lift mx-auto mt-6 max-w-2xl text-balance text-xl font-medium leading-relaxed sm:text-2xl" style={{ animationDelay: '.12s' }}>
                     A block puzzle in sea glass. Fill a row, a column or a pool, and let the tide take it.
                 </p>
@@ -19,7 +19,7 @@ export function Hero() {
             <div className="tl-in relative mx-auto mt-14 max-w-5xl px-4 pb-20 sm:px-6 sm:pb-28" style={{ animationDelay: '.38s' }}>
                 <div className="tl-ipad">
                     <img src={shotUrl('coral')} width={1600} height={1200} fetchPriority="high" className="aspect-[4/3] w-full rounded-[1.1rem] object-cover"
-                         alt="Tidelight on iPad: glass blocks, a jewel and a piece of coral on a board floating over a sunrise sea" />
+                         alt="Glass Tide on iPad: glass blocks, a jewel and a piece of coral on a board floating over a sunrise sea" />
                 </div>
             </div>
         </section>
@@ -154,8 +154,8 @@ export function Pricing() {
                 <p className="mx-auto mt-8 max-w-2xl text-center text-xl" data-reveal>One payment through the App Store. No ads and no subscription.</p>
                 <ul className="mx-auto mt-12 grid max-w-4xl gap-6 text-lg sm:grid-cols-3" data-reveal>
                     <li className="flex items-center gap-3"><MonitorSmartphone className="h-7 w-7 shrink-0 text-tl-sun" /><span><strong className="block text-xl font-semibold">iPad and Mac</strong><span className="text-tl-mist">iPadOS 18 or macOS 15, or later</span></span></li>
-                    <li className="flex items-center gap-3"><LifeBuoy className="h-7 w-7 shrink-0 text-tl-sun" /><span><strong className="block text-xl font-semibold">Need a hand?</strong><a href="/games/support?game=tidelight" className={link}>Help and support</a></span></li>
-                    <li className="flex items-center gap-3"><CloudOff className="h-7 w-7 shrink-0 text-tl-sun" /><span><strong className="block text-xl font-semibold">No data collected</strong><a href="/games/tidelight/privacy" className={link}>Privacy policy</a></span></li>
+                    <li className="flex items-center gap-3"><LifeBuoy className="h-7 w-7 shrink-0 text-tl-sun" /><span><strong className="block text-xl font-semibold">Need a hand?</strong><a href="/games/support?game=glass-tide" className={link}>Help and support</a></span></li>
+                    <li className="flex items-center gap-3"><CloudOff className="h-7 w-7 shrink-0 text-tl-sun" /><span><strong className="block text-xl font-semibold">No data collected</strong><a href="/games/glass-tide/privacy" className={link}>Privacy policy</a></span></li>
                 </ul>
             </div>
         </section>
@@ -167,15 +167,15 @@ export function SiteFooter() {
         <footer className="border-t border-white/10 bg-tl-ink-2">
             <div className="mx-auto flex max-w-7xl flex-col items-center gap-8 px-4 py-14 text-center sm:px-6 md:flex-row md:justify-between md:text-left lg:px-8"
                  style={{ paddingBottom: 'calc(3.5rem + env(safe-area-inset-bottom, 0px))' }}>
-                <a href="/games/tidelight" className="flex items-center gap-4">
+                <a href="/games/glass-tide" className="flex items-center gap-4">
                     <img src={`${ASSETS}/app-icon-180.webp`} alt="" className="h-14 w-14 rounded-[22%]" />
-                    <span className="tl-display text-2xl">Tidelight</span>
+                    <span className="tl-display text-2xl">Glass Tide</span>
                 </a>
                 <nav aria-label="Footer" className="flex flex-wrap justify-center gap-x-6 gap-y-2 text-tl-foam/85">
-                    <a href="/games/tidelight#seas" className="hover:text-tl-sun">The seas</a>
-                    <a href="/games/tidelight#pricing" className="hover:text-tl-sun">Pricing</a>
-                    <a href="/games/support?game=tidelight" className="hover:text-tl-sun">Support</a>
-                    <a href="/games/tidelight/privacy" className="hover:text-tl-sun">Privacy</a>
+                    <a href="/games/glass-tide#seas" className="hover:text-tl-sun">The seas</a>
+                    <a href="/games/glass-tide#pricing" className="hover:text-tl-sun">Pricing</a>
+                    <a href="/games/support?game=glass-tide" className="hover:text-tl-sun">Support</a>
+                    <a href="/games/glass-tide/privacy" className="hover:text-tl-sun">Privacy</a>
                     <a href="/games" className="hover:text-tl-sun">More games</a>
                 </nav>
                 <p className="text-tl-mist">&copy; {new Date().getFullYear()} ServiceStack Inc.</p>

@@ -23,7 +23,7 @@ const featured: { id: GameId, badge: string, text: string, platforms: string }[]
     platforms: 'iPad',
   },
   {
-    id: 'tidelight',
+    id: 'glass-tide',
     badge: 'New game · Coming soon',
     text: 'A block puzzle in sea glass. Fill rows, columns and pools, collect jewels and sail across five seas. The first 20 levels are free, with no ads.',
     platforms: 'iPad · Mac',

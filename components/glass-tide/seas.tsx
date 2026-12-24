@@ -42,7 +42,7 @@ export default function Seas() {
                         <p className={`mt-6 inline-block rounded-full px-4 py-1 font-semibold ${sea.free ? 'bg-tl-sun text-tl-ink [text-shadow:none]' : 'border border-white/50'}`}>{sea.free ? 'Free' : 'In the full game'}</p>
                     </div>
                     <div className="tl-ipad">
-                        <img key={sea.id} src={shotUrl(sea.id)} alt={`A Tidelight level in ${sea.name}`} loading="lazy" width={1600} height={1200} className="tl-in aspect-[4/3] w-full rounded-[1.1rem] object-cover" />
+                        <img key={sea.id} src={shotUrl(sea.id)} alt={`A Glass Tide level in ${sea.name}`} loading="lazy" width={1600} height={1200} className="tl-in aspect-[4/3] w-full rounded-[1.1rem] object-cover" />
                     </div>
                 </div>
             </div>

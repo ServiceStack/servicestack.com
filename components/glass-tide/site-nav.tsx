@@ -9,7 +9,7 @@ const links = [
     { href: '#seas', name: 'The seas' },
     { href: '#gallery', name: 'Gallery' },
     { href: '#pricing', name: 'Pricing' },
-    { href: '/games/support?game=tidelight', name: 'Support' },
+    { href: '/games/support?game=glass-tide', name: 'Support' },
 ]
 
 export default function SiteNav() {
@@ -27,10 +27,10 @@ export default function SiteNav() {
         <header className={`fixed inset-x-0 top-0 z-50 transition-colors duration-500 ${scrolled || open ? 'bg-tl-ink/85 shadow-[0_1px_0_#ffffff1f] backdrop-blur-xl' : ''}`}
                 style={{ paddingTop: 'env(safe-area-inset-top, 0px)' }}>
             <div className="mx-auto flex h-16 max-w-7xl items-center justify-between px-4 sm:px-6 lg:px-8">
-                <a href="#top" className="flex items-center gap-3" aria-label="Tidelight, back to top">
+                <a href="#top" className="flex items-center gap-3" aria-label="Glass Tide, back to top">
                     <img src={`${ASSETS}/app-icon-180.webp`} alt="" className="h-9 w-9 rounded-[22%]" />
                     <span className="flex flex-col leading-none">
-                        <span className="tl-display text-xl">Tidelight</span>
+                        <span className="tl-display text-xl">Glass Tide</span>
                         <span className="mt-0.5 text-xs text-tl-foam/85">by ServiceStack</span>
                     </span>
                 </a>

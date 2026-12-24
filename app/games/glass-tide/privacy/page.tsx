@@ -1,20 +1,20 @@
 import type { Metadata } from 'next'
 import { ArrowLeft } from "lucide-react"
-import { fontVariables } from "@/components/tidelight/fonts"
-import { ASSETS, CONTACT } from "@/components/tidelight/data"
-import { SiteFooter } from "@/components/tidelight/sections"
+import { fontVariables } from "@/components/glass-tide/fonts"
+import { ASSETS, CONTACT } from "@/components/glass-tide/data"
+import { SiteFooter } from "@/components/glass-tide/sections"
 
-const description = 'Tidelight collects no personal data. No accounts, analytics, ads or tracking: your progress stays on your device.'
+const description = 'Glass Tide collects no personal data. No accounts, analytics, ads or tracking: your progress stays on your device.'
 
 export const metadata: Metadata = {
-  title: 'Privacy Policy · Tidelight',
+  title: 'Privacy Policy · Glass Tide',
   description,
-  alternates: { canonical: '/games/tidelight/privacy' },
-  icons: { icon: '/img/tidelight/favicon-64.png', apple: '/img/tidelight/apple-icon-180.png' },
+  alternates: { canonical: '/games/glass-tide/privacy' },
+  icons: { icon: '/img/glass-tide/favicon-64.png', apple: '/img/glass-tide/apple-icon-180.png' },
   openGraph: {
-    title: 'Tidelight Privacy Policy',
+    title: 'Glass Tide Privacy Policy',
     description,
-    images: [{ url: '/img/tidelight/og.jpg', width: 1200, height: 630 }],
+    images: [{ url: '/img/glass-tide/og.jpg', width: 1200, height: 630 }],
     type: 'website',
   },
 }
@@ -26,7 +26,7 @@ const sections = [
   {
     title: 'We collect no data',
     body: <>
-      Tidelight does not collect, store, transmit or share any personal information. There are no accounts or sign-ins,
+      Glass Tide does not collect, store, transmit or share any personal information. There are no accounts or sign-ins,
       no analytics, no advertising, no tracking and no third-party SDKs that collect data. We don&rsquo;t receive any
       information about you or how you play.
     </>,
@@ -66,7 +66,7 @@ const sections = [
   {
     title: 'If you contact us',
     body: <>
-      If you write to us through our <a href="/games/support?game=tidelight" className={link}>support page</a> or by
+      If you write to us through our <a href="/games/support?game=glass-tide" className={link}>support page</a> or by
       email, we use your email address only to reply to you. We keep your message and any files you attach privately so we
       can follow up, and never share them or use them for marketing.
     </>,
@@ -83,21 +83,21 @@ const sections = [
     title: 'Contact',
     body: <>
       Questions about this policy? Email us at <a href={`mailto:${CONTACT}`} className={link}>{CONTACT}</a>.
-      Tidelight is made by ServiceStack, Inc.
+      Glass Tide is made by ServiceStack, Inc.
     </>,
   },
 ]
 
-export default function TidelightPrivacyPage() {
+export default function GlassTidePrivacyPage() {
   return (
     <div className={`tl-page ${fontVariables}`}>
       <header className="border-b border-white/10 bg-tl-ink-2" style={{ paddingTop: 'env(safe-area-inset-top, 0px)' }}>
         <div className="mx-auto flex h-16 max-w-3xl items-center justify-between px-4 sm:px-6">
-          <a href="/games/tidelight" className="flex items-center gap-3">
+          <a href="/games/glass-tide" className="flex items-center gap-3">
             <img src={`${ASSETS}/app-icon-180.webp`} alt="" className="h-9 w-9 rounded-[22%]" />
-            <span className="tl-display text-lg">Tidelight</span>
+            <span className="tl-display text-lg">Glass Tide</span>
           </a>
-          <a href="/games/tidelight" className="flex items-center gap-1.5 text-sm font-semibold text-tl-foam/80 hover:text-tl-sun">
+          <a href="/games/glass-tide" className="flex items-center gap-1.5 text-sm font-semibold text-tl-foam/80 hover:text-tl-sun">
             <ArrowLeft className="h-4 w-4" /> Back to the game
           </a>
         </div>
@@ -107,7 +107,7 @@ export default function TidelightPrivacyPage() {
         <article className="mx-auto max-w-3xl px-4 sm:px-6">
           <h1 className="tl-display text-4xl leading-[1.15] sm:text-5xl">Privacy Policy</h1>
           <p className="mt-6 text-lg leading-relaxed text-tl-foam/85 sm:text-xl">
-            The short version: Tidelight collects no data about you. Not your name, not your email, not how you play.
+            The short version: Glass Tide collects no data about you. Not your name, not your email, not how you play.
           </p>
           <div className="mt-12 space-y-10">
             {sections.map(s => (

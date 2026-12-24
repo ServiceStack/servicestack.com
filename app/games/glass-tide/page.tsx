@@ -1,33 +1,33 @@
 import type { Metadata } from 'next'
-import { fontVariables } from "@/components/tidelight/fonts"
-import SiteNav from "@/components/tidelight/site-nav"
-import Seas from "@/components/tidelight/seas"
-import Gallery from "@/components/tidelight/gallery"
+import { fontVariables } from "@/components/glass-tide/fonts"
+import SiteNav from "@/components/glass-tide/site-nav"
+import Seas from "@/components/glass-tide/seas"
+import Gallery from "@/components/glass-tide/gallery"
 import { RevealObserver } from "@/components/spell-stone/effects"
-import { Comforts, Hero, HowItPlays, Pricing, SiteFooter, Ways } from "@/components/tidelight/sections"
+import { Comforts, Hero, HowItPlays, Pricing, SiteFooter, Ways } from "@/components/glass-tide/sections"
 
 const description = 'A block puzzle in sea glass for iPad and Mac. Fill rows, columns and pools, collect jewels and sail across five seas. The first 20 levels are free, with no ads.'
 
 export const metadata: Metadata = {
-  title: 'Tidelight · A sea glass block puzzle for iPad and Mac',
+  title: 'Glass Tide · A sea glass block puzzle for iPad and Mac',
   description,
-  alternates: { canonical: '/games/tidelight' },
-  icons: { icon: '/img/tidelight/favicon-64.png', apple: '/img/tidelight/apple-icon-180.png' },
+  alternates: { canonical: '/games/glass-tide' },
+  icons: { icon: '/img/glass-tide/favicon-64.png', apple: '/img/glass-tide/apple-icon-180.png' },
   openGraph: {
-    title: 'Tidelight',
+    title: 'Glass Tide',
     description,
-    images: [{ url: '/img/tidelight/og.jpg', width: 1200, height: 630 }],
+    images: [{ url: '/img/glass-tide/og.jpg', width: 1200, height: 630 }],
     type: 'website',
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Tidelight',
+    title: 'Glass Tide',
     description,
-    images: ['/img/tidelight/og.jpg'],
+    images: ['/img/glass-tide/og.jpg'],
   },
 }
 
-export default function TidelightPage() {
+export default function GlassTidePage() {
   return (
     <div className={`tl-page ${fontVariables}`}>
       <SiteNav />

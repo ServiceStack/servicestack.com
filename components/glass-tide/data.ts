@@ -1,7 +1,7 @@
-// Tidelight facts and copy. Keep in step with the game repo's Tidelight/Core/Access.swift (what's free),
+// Glass Tide facts and copy. Keep in step with the game repo's Tidelight/Core/Access.swift (what's free),
 // Tidelight/Core/Biome.swift (the seas) and Tidelight/UI/Store.swift (help on each difficulty).
 
-export const ASSETS = '/img/tidelight'
+export const ASSETS = '/img/glass-tide'
 export const CONTACT = 'team@servicestack.net'
 
 export type Sea = { id: string, name: string, levels: string, music: string, text: string, free: boolean }
