@@ -3,5 +3,6 @@
 @import "./cortex-zero.css";
 @import "./stormbreak-squadron.css";
 @import "./carte-diem.css";
+@import "./intarsio.css";
 
 [type='button'], button[type='submit'] { cursor: pointer; }

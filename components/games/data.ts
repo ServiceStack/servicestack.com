@@ -5,7 +5,7 @@
 export const ASSETS = '/img/games'
 export const CONTACT = 'team@servicestack.net'
 
-export type GameId = 'spell-stone' | 'cortex-zero' | 'stormbreak-squadron' | 'carte-diem'
+export type GameId = 'spell-stone' | 'cortex-zero' | 'stormbreak-squadron' | 'carte-diem' | 'intarsio'
 
 export type SupportedGame = {
     id: GameId
@@ -24,6 +24,8 @@ export const games: SupportedGame[] = [
       devices: ['iPhone', 'iPad', 'Mac', 'Windows', 'Linux', 'Other'] },
     { id: 'carte-diem', name: 'Carte Diem', genre: 'Solitaire and classic card games', status: 'Coming soon',
       devices: ['iPad', 'Mac', 'Other'] },
+    { id: 'intarsio', name: 'Intarsio', genre: 'Wooden puzzles, Italian art', status: 'Coming soon',
+      devices: ['iPad', 'Other'] },
 ]
 
 export const topics = ['Gameplay help', 'Bug or crash', 'Purchase or restore', 'Saves and progress', 'Feedback and ideas', 'Something else']

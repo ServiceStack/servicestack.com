@@ -279,9 +279,89 @@ function CarteDiemFaq() {
     )
 }
 
+function IntarsioFaq() {
+    return (
+        <>
+            <details id="intarsio-faq-restore" className="gs-qa">
+                <summary>How do I restore the full game?</summary>
+                <div className="gs-answer">
+                    <p>Sign in to the App Store with the Apple Account you bought it with and connect to the internet. The full game normally opens by itself.</p>
+                    <p>If it doesn&apos;t, open <strong>My Museum</strong>, tap a work marked &ldquo;In the full game&rdquo;, then tap <strong>Restore purchase</strong>.</p>
+                </div>
+            </details>
+            <details id="intarsio-faq-price" className="gs-qa">
+                <summary>What&apos;s free, and what costs money?</summary>
+                <div className="gs-answer">
+                    <p>The first six works and all of <strong>Classic</strong> are free, with every level of effort, help and undo. One payment of $3.99 unlocks the other six works, and the evenings after them, when all twelve return in new pieces. Prices vary by country.</p>
+                    <p>There are no subscriptions or ads.</p>
+                </div>
+            </details>
+            <details id="intarsio-faq-family" className="gs-qa">
+                <summary>Can my family share it?</summary>
+                <div className="gs-answer">
+                    <p>Yes. If you use Apple&apos;s Family Sharing and share purchases, your family can open the full game too.</p>
+                </div>
+            </details>
+            <details id="intarsio-faq-charged" className="gs-qa">
+                <summary>I was charged but the works are still locked</summary>
+                <div className="gs-answer">
+                    <p>Purchases sometimes wait for approval (for example <em>Ask to Buy</em>) or finish after a dropped connection. Reopen the game while online: it checks for your purchase and unlocks the works. If they&apos;re still locked, try <strong>Restore purchase</strong>, then send us a message below.</p>
+                    <p>Payments and refunds are handled by Apple. To request a refund, visit <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
+                </div>
+            </details>
+            <details id="intarsio-faq-play" className="gs-qa">
+                <summary>How do I play?</summary>
+                <div className="gs-answer">
+                    <p>Drag the wooden blocks onto the board until the whole picture is filled. Lift a block to move it again, or drop it off the board to put it back in the tray.</p>
+                    <p>Stuck? Tap <strong>Aiuto</strong> (Help) and the game places a block for you. Use it as often as you like: you can&apos;t fail a masterpiece.</p>
+                </div>
+            </details>
+            <details id="intarsio-faq-effort" className="gs-qa">
+                <summary>It&apos;s too hard, or too easy</summary>
+                <div className="gs-answer">
+                    <p>On the Home screen, choose <strong>Dolce</strong>, <strong>Moderato</strong>, <strong>Vivace</strong> or <strong>Virtuoso</strong>. A work you&apos;ve already started keeps its level, unless you choose to start it again.</p>
+                </div>
+            </details>
+            <details id="intarsio-faq-new" className="gs-qa">
+                <summary>When do new works arrive?</summary>
+                <div className="gs-answer">
+                    <p>Finish all three works, and the next three are ready from 4 o&apos;clock the next morning. If you miss a day, they wait for you.</p>
+                </div>
+            </details>
+            <details id="intarsio-faq-sound" className="gs-qa">
+                <summary>There&apos;s no sound</summary>
+                <div className="gs-answer">
+                    <p>Check that the iPad isn&apos;t in silent mode, then tap <strong>Suoni</strong> (Sounds) on the Home screen. The music also stays quiet while another app is playing.</p>
+                </div>
+            </details>
+            <details id="intarsio-faq-saves" className="gs-qa">
+                <summary>Will I lose my museum?</summary>
+                <div className="gs-answer">
+                    <p>The game saves after every move, and updates keep your museum. It&apos;s stored on your iPad, so deleting the game removes it. Your purchase isn&apos;t lost: you can restore it.</p>
+                </div>
+            </details>
+            <details id="intarsio-faq-bug" className="gs-qa">
+                <summary>How do I report a bug?</summary>
+                <div className="gs-answer">
+                    <p>Use the form below and tell us which work you were on, what you did and what you expected to happen. A screenshot or screen recording helps a lot.</p>
+                    <p>You&apos;ll find the game version in <strong>Settings → General → iPad Storage → Intarsio</strong>.</p>
+                </div>
+            </details>
+            <details id="intarsio-faq-privacy" className="gs-qa">
+                <summary>What data does the game collect?</summary>
+                <div className="gs-answer">
+                    <p>None. Intarsio has no accounts, ads or analytics. It only saves your progress and settings on your own iPad.</p>
+                    <p>If you contact us, we use your email address only to reply to you, and keep your message privately so we can follow up. See the <a href="/games/intarsio/privacy">Intarsio Privacy Policy</a>.</p>
+                </div>
+            </details>
+        </>
+    )
+}
+
 export const faqs: Record<GameId, () => React.ReactNode> = {
     'spell-stone': SpellStoneFaq,
     'cortex-zero': CortexZeroFaq,
     'stormbreak-squadron': StormbreakSquadronFaq,
     'carte-diem': CarteDiemFaq,
+    'intarsio': IntarsioFaq,
 }

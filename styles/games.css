@@ -32,6 +32,9 @@
 .gs-page [data-game="carte-diem"], .gs-page[data-game="carte-diem"], .gs-page:has(#game-carte-diem:checked) {
     --accent: #e9c77a; --accent-2: #c4923f; --accent-ink: #2a1c05; --accent-glow: rgba(52, 160, 115, .36);
 }
+.gs-page [data-game="intarsio"], .gs-page[data-game="intarsio"], .gs-page:has(#game-intarsio:checked) {
+    --accent: #e3b355; --accent-2: #b98a3c; --accent-ink: #2a1705; --accent-glow: rgba(70, 120, 210, .36);
+}
 
 html:has(.gs-page) { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: #0b0c12; color-scheme: dark; }
 .gs-page {
