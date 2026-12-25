@@ -2,9 +2,10 @@
 
 import { useEffect, useState } from "react"
 import { Menu, X } from "lucide-react"
-import { ASSETS } from "./data"
+import { ASSETS, trailerId } from "./data"
 
 const links = [
+    ...(trailerId ? [{ href: '#trailer', name: 'Trailer' }] : []),
     { href: '#works', name: 'The works' },
     { href: '#play', name: 'How it plays' },
     { href: '#gallery', name: 'Gallery' },

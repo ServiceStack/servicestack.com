@@ -3,6 +3,8 @@ import { fontVariables } from "@/components/intarsio/fonts"
 import SiteNav from "@/components/intarsio/site-nav"
 import Museum from "@/components/intarsio/museum"
 import Gallery from "@/components/intarsio/gallery"
+import Trailer from "@/components/intarsio/trailer"
+import { trailerId } from "@/components/intarsio/data"
 import { RevealObserver } from "@/components/spell-stone/effects"
 import { Comforts, Features, Hero, Pricing, SectionHeading, SiteFooter, Stats } from "@/components/intarsio/sections"
 
@@ -34,6 +36,14 @@ export default function IntarsioPage() {
       <main>
         <Hero />
         <Stats />
+        {trailerId && (
+          <section id="trailer" className="pt-24 sm:pt-32" aria-label="Trailer">
+            <div className="mx-auto max-w-5xl px-4 sm:px-6">
+              <SectionHeading eyebrow="Il trailer" title="See it come together">Turn the sound on for the music and the wooden blocks.</SectionHeading>
+              <div className="mt-14" data-reveal><Trailer /></div>
+            </div>
+          </section>
+        )}
         <section id="works" className="py-24 sm:py-32">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
             <SectionHeading eyebrow="Il mio museo" title="Twelve works, four rooms">
