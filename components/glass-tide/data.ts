@@ -4,6 +4,9 @@
 export const ASSETS = '/img/glass-tide'
 export const CONTACT = 'team@servicestack.net'
 
+// On YouTube: https://youtu.be/hgBk3Vhx8Jo
+export const trailerId = 'hgBk3Vhx8Jo'
+
 export type Sea = { id: string, name: string, levels: string, music: string, text: string, free: boolean }
 
 // The five seas, in the game's order. After level 50 they come round again.

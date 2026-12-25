@@ -64,7 +64,7 @@ public/img/carte-diem/       # Game art, court cards and landscape 4:3 iPad capt
 components/intarsio/          # Intarsio mini site (data.ts, sections.tsx, museum room picker, gallery)
 styles/intarsio.css          # Its theme tokens (it-*: ink/ivory/mist/gold, lapis and walnut surfaces), Cinzel + EB Garamond
 public/img/intarsio/         # Framed works, study textures and landscape 4:3 iPad captures (game repo: store/screenshots)
-components/glass-tide/         # Glass Tide mini site (data.ts, sections.tsx, sea picker, gallery)
+components/glass-tide/         # Glass Tide mini site (data.ts, sections.tsx, trailer, sea picker, gallery)
 styles/glass-tide.css         # Its theme tokens (tl-*: ink/foam/mist/sun), Philosopher + Figtree
 public/img/glass-tide/        # The five seas, board tiles and landscape 4:3 captures (game repo README: -size, -snap)
 public/img/hub/              # Card art for the home hub

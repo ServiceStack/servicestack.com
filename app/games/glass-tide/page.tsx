@@ -3,6 +3,7 @@ import { fontVariables } from "@/components/glass-tide/fonts"
 import SiteNav from "@/components/glass-tide/site-nav"
 import Seas from "@/components/glass-tide/seas"
 import Gallery from "@/components/glass-tide/gallery"
+import Trailer from "@/components/glass-tide/trailer"
 import { RevealObserver } from "@/components/spell-stone/effects"
 import { Comforts, Hero, HowItPlays, Pricing, SiteFooter, Ways } from "@/components/glass-tide/sections"
 
@@ -33,6 +34,13 @@ export default function GlassTidePage() {
       <SiteNav />
       <main>
         <Hero />
+        <section id="trailer" className="pt-24 sm:pt-32">
+          <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <h2 className="tl-display text-5xl sm:text-6xl" data-reveal>Five seas in about a minute</h2>
+            <p className="mt-4 text-xl text-tl-foam/85" data-reveal>Turn the sound on. Every move is the real game.</p>
+            <div className="mt-12" data-reveal><Trailer /></div>
+          </div>
+        </section>
         <HowItPlays />
         <Seas />
         <Ways />
