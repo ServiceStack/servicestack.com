@@ -18,7 +18,7 @@ export default function GameShowcase() {
 
     return (
         <div className="mt-14">
-            {/* Tiles in the same order as the app's two pages of games */}
+            {/* Tiles in the same order as the app's pages of games */}
             <div role="tablist" aria-label="Card games" onKeyDown={onKeyDown}
                  className="grid grid-cols-2 gap-3 sm:grid-cols-4 sm:gap-4" data-reveal>
                 {cardGames.map((x, i) => {
@@ -59,7 +59,7 @@ export default function GameShowcase() {
                     <dl className="mt-6 divide-y divide-cd-gold/15 border-y border-cd-gold/15">
                         {g.levels.map(l => (
                             <div key={l.name} className="flex gap-4 py-2.5">
-                                <dt className="w-20 shrink-0 font-semibold text-cd-gold">{l.name}</dt>
+                                <dt className="w-24 shrink-0 font-semibold text-cd-gold">{l.name}</dt>
                                 <dd className="text-cd-ivory/75">{l.text}</dd>
                             </div>
                         ))}

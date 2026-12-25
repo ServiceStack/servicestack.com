@@ -13,7 +13,7 @@ const featured: { id: GameId, badge: string, text: string, platforms: string }[]
   {
     id: 'carte-diem',
     badge: 'New game · Coming soon',
-    text: 'Eight timeless card games on one beautiful table, from Solitaire and FreeCell to Hearts and Gin Rummy. Four are free, with no ads.',
+    text: 'Twelve timeless card games on one beautiful table, from Solitaire and FreeCell to Hearts and Cribbage. Four are free, with no ads.',
     platforms: 'iPad · Mac',
   },
   {

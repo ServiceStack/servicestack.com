@@ -1,4 +1,4 @@
-import { Check, ChevronDown, CloudOff, Eye, Hand, Laptop, Lightbulb, Save, Tablet, Undo2, WifiOff } from "lucide-react"
+import { Check, ChevronDown, CloudOff, Eye, Hand, Laptop, Lightbulb, Save, Tablet, Undo2, WifiOff, ZoomIn, ChartNoAxesColumn } from "lucide-react"
 import { ASSETS, cardGames, courts, shotUrl, stats, suits } from "./data"
 
 export function SectionHeading({ eyebrow, title, children }: { eyebrow: string, title: React.ReactNode, children?: React.ReactNode }) {
@@ -20,7 +20,7 @@ export function Hero() {
                 <h1 className="cd-in cd-display cd-gold mt-7 text-[clamp(3.2rem,13vw,7rem)] leading-none" style={{ animationDelay: '.1s' }}>Carte Diem</h1>
                 <p className="cd-in cd-display mt-5 text-xl italic text-cd-ivory sm:text-2xl" style={{ animationDelay: '.2s' }}>Seize the cards.</p>
                 <p className="cd-in mx-auto mt-5 max-w-2xl text-balance text-lg leading-relaxed text-cd-ivory/80 sm:text-xl" style={{ animationDelay: '.3s' }}>
-                    Eight timeless card games, beautifully made for iPad and Mac. Four are free, and there isn&apos;t an ad in sight.
+                    Twelve timeless card games, beautifully made for iPad and Mac. Four are free, and there isn&apos;t an ad in sight.
                 </p>
                 <div className="cd-in mt-8 flex flex-wrap items-center justify-center gap-4" style={{ animationDelay: '.4s' }}>
                     <a href="#games" className="cd-btn">See the games <ChevronDown className="h-4 w-4" /></a>
@@ -54,19 +54,29 @@ export function Stats() {
 
 const features = [
     {
+        shot: 'daily', title: 'A new deal every day',
+        text: 'One winnable deal a day, the same for everyone. Win it and a golden sun lights up your calendar. Missed a day? You can always go back.',
+        points: ['A mix of games through the week, easier on Mondays', 'Paid games are free when they\'re the Daily Deal', 'Keep your streak going'],
+    },
+    {
+        shot: 'journey', title: 'A hundred deals, dawn to midnight',
+        text: 'The Journey winds through a hundred winnable deals while the sky turns from first light to stars. Win each one, then go back for all three stars.',
+        points: ['Three stages open at a time, so one hard deal never blocks you', 'Stars for winning, for no hints and for few moves', 'Stages from paid games need that game'],
+    },
+    {
         shot: 'spider', title: 'Tap a card. It knows where to go.',
         text: 'Tap to send a card to its best place, or drag it yourself. Big, clear numbers stay readable from the sofa, and the whole table is laid out for landscape.',
         points: ['Tap or drag, whichever feels natural', 'Undo as far back as you like, even a new deal', 'Smooth 120 fps motion on iPad Pro'],
     },
     {
         shot: 'freecell', title: 'Deals you can actually win',
-        text: 'Most card apps shuffle and hope. Here, every deal in FreeCell, Spider, TriPeaks, Pyramid and the first three levels of Solitaire is known to be winnable. There\'s always a way through, even if it takes an undo or two.',
-        points: ['Hints that look ahead when there\'s no obvious move', 'It tells you when no moves are left', 'Want pure luck? Solitaire\'s Expert level deals anything'],
+        text: 'Most card apps shuffle and hope. Here, every solitaire deal below Expert is known to be winnable, and so is every Daily Deal. There\'s always a way through, even if it takes an undo or two.',
+        points: ['Hints that look ahead when there\'s no obvious move', 'It tells you when no moves are left', 'Want pure luck? Expert deals anything'],
     },
     {
         shot: 'hearts', title: 'Good company at the table',
-        text: 'Luca, Bianca and Sofia make up the numbers in Hearts, Spades and Gin Rummy. They only use what a fair player could know, so when they win, they\'ve earned it.',
-        points: ['Relaxed, careful or sharp: change it any time', 'Cards you can\'t play are dimmed', 'Tap the table to hurry them along'],
+        text: 'Luca, Bianca and Sofia make up the numbers in Hearts, Spades, Euchre and the rest. They only use what a fair player could know, so when they win, they\'ve earned it.',
+        points: ['Relaxed, careful or sharp, or a three-table Tournament', 'Cards you can\'t play are dimmed', 'Tap the table to hurry them along'],
     },
 ]
 
@@ -122,9 +132,11 @@ export function Cards() {
 
 const comforts = [
     { icon: Save, title: 'Saved as you play', text: 'Every game waits where you left it, undo history and all.' },
-    { icon: Lightbulb, title: 'A hint when you want one', text: 'In all eight games, whether you\'re playing cards or bidding.' },
+    { icon: Lightbulb, title: 'A hint when you want one', text: 'In all twelve games, whether you\'re playing cards or bidding.' },
     { icon: Undo2, title: 'Change your mind', text: 'Take back a move, or the new deal you didn\'t mean to start.' },
-    { icon: Eye, title: 'Learn as you go', text: 'How to Play explains each game in a few short lines.' },
+    { icon: Eye, title: 'Learn as you go', text: 'How to Play explains each game in a few short lines, and VoiceOver names every card.' },
+    { icon: ZoomIn, title: 'Easy on the eyes', text: 'Large print and four-colour suits, in Settings.' },
+    { icon: ChartNoAxesColumn, title: 'Your personal bests', text: 'Wins, streaks and records for every game and level.' },
     { icon: WifiOff, title: 'Play anywhere', text: 'On a plane or by the pool. The games don\'t need a connection.' },
     { icon: Hand, title: 'Real card sounds', text: 'Recorded from real cards. Mute them whenever you like.' },
 ]
@@ -154,7 +166,7 @@ export function Pricing() {
             <div className="cd-rays absolute inset-0 opacity-60" aria-hidden="true" />
             <div className="relative mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
                 <SectionHeading eyebrow="Pricing" title="Pay once, or not at all">
-                    Solitaire, FreeCell, Spider and Hearts are free. The other four each give you a free first deal, so you only buy a game you already like.
+                    Solitaire, FreeCell, Spider and Hearts are free. The other eight each give you a free first deal, so you only buy a game you already like.
                 </SectionHeading>
                 <div className="mt-14 grid gap-5 md:grid-cols-3" data-reveal>
                     <div className="cd-plan">
@@ -170,7 +182,7 @@ export function Pricing() {
                     <div className="cd-plan cd-plan-main">
                         <h3 className="cd-display text-2xl">All Games</h3>
                         <p className="mt-3"><span className="cd-display cd-gold text-4xl">$4.99</span> <span className="text-cd-mist">once</span></p>
-                        <p className="mt-4 text-cd-ivory/75">All eight games, and any we add later.</p>
+                        <p className="mt-4 text-cd-ivory/75">All twelve games, and any we add later.</p>
                     </div>
                 </div>
                 <p className="mx-auto mt-8 max-w-2xl text-center text-cd-mist" data-reveal>

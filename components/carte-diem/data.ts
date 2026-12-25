@@ -3,6 +3,8 @@
 
 export const ASSETS = '/img/carte-diem'
 export const CONTACT = 'team@servicestack.net'
+/** The trailer's YouTube video ID */
+export const trailerId = 'Gym38tAshBY'
 
 export type CardGame = {
     id: string
@@ -40,6 +42,7 @@ export const cardGames: CardGame[] = [
             { name: 'Easy', text: 'Room for plenty of mistakes' },
             { name: 'Medium', text: 'Needs a little planning' },
             { name: 'Hard', text: 'Every free cell counts' },
+            { name: 'Master', text: 'Only three free cells' },
         ],
         note: 'Deals are numbered to match Microsoft FreeCell',
     },
@@ -52,6 +55,7 @@ export const cardGames: CardGame[] = [
             { name: 'Easy', text: 'One suit' },
             { name: 'Medium', text: 'Two suits' },
             { name: 'Hard', text: 'Four suits, the full challenge' },
+            { name: 'Master', text: 'Four suits, and no undo' },
         ],
         note: '600 deals, each one won by our solver',
     },
@@ -64,6 +68,7 @@ export const cardGames: CardGame[] = [
             { name: 'Easy', text: 'Relaxed opponents' },
             { name: 'Medium', text: 'Careful opponents' },
             { name: 'Hard', text: 'Sharp opponents who plan ahead' },
+            { name: 'Tournament', text: 'Beat three tougher and tougher tables in a row' },
         ],
         note: 'Three computer players who never peek at your cards',
     },
@@ -76,8 +81,9 @@ export const cardGames: CardGame[] = [
             { name: 'Easy', text: 'Generous deals with long streaks' },
             { name: 'Medium', text: 'Choose your streaks with care' },
             { name: 'Hard', text: 'Tough but winnable' },
+            { name: 'Expert', text: 'Any deal, some can\'t be won' },
         ],
-        note: '720 deals, all of them winnable',
+        note: '720 winnable deals across Easy, Medium and Hard',
     },
     {
         id: 'pyramid', name: 'Pyramid', color: '#ecb765', free: false,
@@ -88,8 +94,9 @@ export const cardGames: CardGame[] = [
             { name: 'Easy', text: 'Friendly deals with pairs to spare' },
             { name: 'Medium', text: 'Think before you pair' },
             { name: 'Hard', text: 'Tough but winnable' },
+            { name: 'Expert', text: 'Any deal, some can\'t be won' },
         ],
-        note: '720 deals, all of them winnable',
+        note: '720 winnable deals across Easy, Medium and Hard',
     },
     {
         id: 'spades', name: 'Spades', color: '#b9c6dc', free: false,
@@ -100,6 +107,7 @@ export const cardGames: CardGame[] = [
             { name: 'Easy', text: 'Relaxed opponents, and a good partner' },
             { name: 'Medium', text: 'Careful opponents' },
             { name: 'Hard', text: 'Sharp opponents who plan ahead' },
+            { name: 'Tournament', text: 'Beat three tougher and tougher tables in a row' },
         ],
         note: 'A computer partner who bids and plays for the team',
     },
@@ -112,15 +120,67 @@ export const cardGames: CardGame[] = [
             { name: 'Easy', text: 'A relaxed opponent' },
             { name: 'Medium', text: 'A careful opponent' },
             { name: 'Hard', text: 'A sharp opponent who watches what you take' },
+            { name: 'Tournament', text: 'Beat three tougher and tougher tables in a row' },
         ],
         note: 'Gin, undercuts and laying off are all scored for you',
+    },
+    {
+        id: 'yukon', name: 'Yukon', color: '#8fc3d6', free: false,
+        tagline: 'Solitaire with the rules let loose',
+        text: 'Every card is on the table from the start, and any face-up card can move with everything on top of it. Dig for the hidden ones before you run out of road.',
+        rules: ['Build columns down in alternating colours', 'Move any face-up card, in order or not', 'Only a King can fill an empty column'],
+        levels: [
+            { name: 'Easy', text: 'Deals that open up quickly' },
+            { name: 'Medium', text: 'Look before you dig' },
+            { name: 'Hard', text: 'Tough but winnable' },
+        ],
+        note: '720 deals, all of them winnable',
+    },
+    {
+        id: 'golf', name: 'Golf', color: '#a9d65c', free: false,
+        tagline: 'One more card, one more streak',
+        text: 'Clear seven columns by playing cards one higher or lower than the last. Kings only go with Queens, so choose your moment.',
+        rules: ['Play a card one higher or one lower', 'Suits don\'t matter', 'You go through the stock once'],
+        levels: [
+            { name: 'Easy', text: 'Generous deals with long streaks' },
+            { name: 'Medium', text: 'Choose your streaks with care' },
+            { name: 'Hard', text: 'Tough but winnable' },
+            { name: 'Expert', text: 'Any deal, some can\'t be won' },
+        ],
+        note: '720 winnable deals across Easy, Medium and Hard',
+    },
+    {
+        id: 'cribbage', name: 'Cribbage', color: '#dfa77c', free: false,
+        tagline: 'Fifteen two, and a pair is four',
+        text: 'Lay two cards away in the crib, play up to 31, then watch your hand being counted and your pegs race around the board.',
+        rules: ['Score for fifteens, pairs, runs and 31', 'The crib is an extra hand for the dealer', 'First to 121 points wins'],
+        levels: [
+            { name: 'Easy', text: 'A relaxed opponent' },
+            { name: 'Medium', text: 'A careful opponent' },
+            { name: 'Hard', text: 'A sharp opponent who counts everything' },
+            { name: 'Tournament', text: 'Beat three tougher and tougher tables in a row' },
+        ],
+        note: 'Every hand is counted for you, point by point',
+    },
+    {
+        id: 'euchre', name: 'Euchre', color: '#e59ad2', free: false,
+        tagline: 'Where the jacks rule',
+        text: 'Five cards each, a turned-up card and one big question: order it up, or pass? Take three tricks with your partner, or go it alone.',
+        rules: ['The jack of trumps is the highest card', 'The side that makes trumps needs three tricks', 'First team to 10 points wins'],
+        levels: [
+            { name: 'Easy', text: 'Relaxed opponents, and a good partner' },
+            { name: 'Medium', text: 'Careful opponents' },
+            { name: 'Hard', text: 'Sharp opponents who plan ahead' },
+            { name: 'Tournament', text: 'Beat three tougher and tougher tables in a row' },
+        ],
+        note: 'Bianca plays as your partner',
     },
 ]
 
 export const stats = [
-    { value: '8', label: 'Card games' },
+    { value: '12', label: 'Card games' },
     { value: '4', label: 'Free forever' },
-    { value: '3,480', label: 'Winnable deals' },
+    { value: '5,160', label: 'Winnable deals' },
     { value: '0', label: 'Ads' },
 ]
 
@@ -129,6 +189,8 @@ export type Shot = { id: string, title: string, caption: string }
 // Landscape 4:3 captures from the 13-inch iPad build
 export const shots: Shot[] = [
     { id: 'home-1', title: 'Your games', caption: 'Four games fill the screen, and each one opens where you left it.' },
+    { id: 'daily', title: 'Daily Deal', caption: 'A golden sun for every day you win.' },
+    { id: 'journey', title: 'The Journey', caption: 'A hundred stages from first light to midnight.' },
     { id: 'solitaire', title: 'Solitaire', caption: 'Stock at the top left, foundations at the top right, room to think in between.' },
     { id: 'freecell', title: 'FreeCell', caption: 'Four free cells, four foundations and nothing hidden.' },
     { id: 'spider', title: 'Spider', caption: 'A long run of spades heading for the Ace.' },
@@ -137,6 +199,10 @@ export const shots: Shot[] = [
     { id: 'pyramid', title: 'Pyramid', caption: 'Pick the pairs that open up the next row.' },
     { id: 'spades', title: 'Spades', caption: 'Everyone\'s tricks and bids are on the table.' },
     { id: 'gin-rummy', title: 'Gin Rummy', caption: 'A set of threes stands up from the hand by itself.' },
+    { id: 'yukon', title: 'Yukon', caption: 'Any face-up card can move, with everything on top of it.' },
+    { id: 'golf', title: 'Golf', caption: 'Up or down by one, for as long as the streak lasts.' },
+    { id: 'cribbage', title: 'Cribbage', caption: 'The count is on the table and the pegs are on the board.' },
+    { id: 'euchre', title: 'Euchre', caption: 'The jack of trumps comes down.' },
 ]
 
 export const shotUrl = (id: string, small = false) => `${ASSETS}/shots/${id}${small ? '-sm' : ''}.webp`

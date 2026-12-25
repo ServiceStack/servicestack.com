@@ -5,6 +5,7 @@ import { Menu, X } from "lucide-react"
 import { ASSETS } from "./data"
 
 const links = [
+    { href: '#trailer', name: 'Trailer' },
     { href: '#games', name: 'Games' },
     { href: '#play', name: 'How it plays' },
     { href: '#cards', name: 'The cards' },
