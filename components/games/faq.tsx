@@ -430,8 +430,8 @@ function GlassTideFaq() {
             <details id="glass-tide-faq-saves" className="gs-qa">
                 <summary>Will I lose my progress?</summary>
                 <div className="gs-answer">
-                    <p>The game saves after every move, and updates keep your progress. It&apos;s stored on your device, so deleting the game from an iPad removes it. Your purchase isn&apos;t lost: you can restore it.</p>
-                    <p>Progress doesn&apos;t move between iPad and Mac yet, so each keeps its own.</p>
+                    <p>The game saves after every move, and updates keep your progress. From version 1.1, your stars and best scores are also kept in your own iCloud, so they follow you between iPad and Mac and come back if you reinstall the game. A half-played game stays on the device you started it on.</p>
+                    <p>Each device needs to be signed in to the same Apple Account, with <strong>Sync progress with iCloud</strong> on in Settings. Your purchase isn&apos;t lost either: you can restore it.</p>
                 </div>
             </details>
             <details id="glass-tide-faq-bug" className="gs-qa">
@@ -444,7 +444,7 @@ function GlassTideFaq() {
             <details id="glass-tide-faq-privacy" className="gs-qa">
                 <summary>What data does the game collect?</summary>
                 <div className="gs-answer">
-                    <p>None. Glass Tide has no accounts, ads or analytics. It only saves your progress and settings on your own device.</p>
+                    <p>None. Glass Tide has no accounts, ads or analytics. Your progress is saved on your own device and in your own iCloud, which we can&apos;t see.</p>
                     <p>If you contact us, we use your email address only to reply to you, and keep your message privately so we can follow up. See the <a href="/games/glass-tide/privacy">Glass Tide Privacy Policy</a>.</p>
                 </div>
             </details>

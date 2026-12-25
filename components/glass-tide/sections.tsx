@@ -39,11 +39,11 @@ export function HowItPlays() {
                 </div>
 
                 <h3 className="tl-display mt-20 text-3xl sm:text-4xl" data-reveal>What you&rsquo;re after</h3>
-                <ul className="mt-8 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-4">
+                <ul className="mt-8 grid gap-x-8 gap-y-10 sm:grid-cols-2 lg:grid-cols-3">
                     {prizes.map(p => (
-                        <li key={p.id} className="flex items-center gap-5 lg:block" data-reveal>
-                            <img src={tileUrl(p.id)} alt="" loading="lazy" width={232} height={232} className="h-28 w-28 shrink-0 rounded-3xl shadow-[0_18px_36px_-14px_#000] lg:h-40 lg:w-40" />
-                            <div className="lg:mt-5">
+                        <li key={p.id} className="flex items-center gap-5" data-reveal>
+                            <img src={tileUrl(p.id)} alt="" loading="lazy" width={232} height={232} className="h-28 w-28 shrink-0 rounded-3xl shadow-[0_18px_36px_-14px_#000]" />
+                            <div>
                                 <h4 className="tl-display text-2xl">{p.name}</h4>
                                 <p className="mt-1.5 text-lg leading-relaxed text-tl-foam/85">{p.text}</p>
                             </div>
@@ -58,7 +58,7 @@ export function HowItPlays() {
 const ways = [
     { name: 'Voyage', text: 'Level after level across five seas, with up to three stars for each. The board, the goal and the pieces keep changing.' },
     { name: 'Endless', text: 'No goal but your best score. Keep clearing to build a streak, and see how long you can keep the board open.' },
-    { name: 'Daily tide', text: 'One new level each day, the same for everyone. Always free.' },
+    { name: 'Daily tide', text: 'One new level each day, the same for everyone, with a calendar to catch up on days you missed. Always free.' },
 ]
 
 export function Ways() {
@@ -101,9 +101,9 @@ const comforts = [
     { icon: Waves, title: 'Call in the riptide', text: 'Clearing lines fills the tide. When it’s full, drag it out to wash nine squares at once.' },
     { icon: Inbox, title: 'Save a piece for later', text: 'Awkward shape? Drop it in the box and play it when there’s room.' },
     { icon: Lightbulb, title: 'A nudge when you want it', text: 'Ask for a hint, undo a move or trade your three pieces for new ones.' },
-    { icon: Wind, title: 'Leave whenever you like', text: 'The game saves after every move and picks up where you left off.' },
+    { icon: Wind, title: 'Leave whenever you like', text: 'The game saves after every move, and iCloud carries your stars between iPad and Mac.' },
     { icon: Keyboard, title: 'At home on a Mac', text: 'Play with a mouse, a trackpad or nothing but the keyboard, in a window or full screen.' },
-    { icon: WifiOff, title: 'Play anywhere', text: 'You only need the internet to buy the full game or restore it.' },
+    { icon: WifiOff, title: 'Play anywhere', text: 'You only need the internet to buy the full game, restore it or sync with iCloud.' },
 ]
 
 export function Comforts() {

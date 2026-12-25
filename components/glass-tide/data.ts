@@ -15,9 +15,9 @@ export const seas: Sea[] = [
     { id: 'glacier', name: 'Glacier Sound', levels: 'Levels 21 to 30', music: 'Celesta', free: false,
       text: 'Ice blocks its square until you clear glass beside it. Some of it has a jewel inside.' },
     { id: 'ember', name: 'Ember Isles', levels: 'Levels 31 to 40', music: 'Harp', free: false,
-      text: 'A low red sun, longer levels and boards that take some planning.' },
+      text: 'Hot coals under a low red sun. Clear each one before its count runs out, or it hardens into rock.' },
     { id: 'pearl', name: 'Moonpearl Deep', levels: 'Levels 41 to 50', music: 'Singing bowls', free: false,
-      text: 'Still water under a full moon, with the toughest boards of the first voyage.' },
+      text: 'Still water under a full moon. Clear beside the pearls to roll them home to the shore.' },
 ]
 
 export const prizes = [
@@ -25,6 +25,8 @@ export const prizes = [
     { id: 'algae', name: 'Algae', text: 'Fill the whole row, column or pool to lift it.' },
     { id: 'coral', name: 'Coral', text: 'Takes two clears: one to crack it, one to break it.' },
     { id: 'ice', name: 'Ice', text: 'Thaws when you clear glass beside it.' },
+    { id: 'ember', name: 'Hot coals', text: 'Count down with every piece you place, then harden into rock.' },
+    { id: 'pearl', name: 'Pearls', text: 'Roll one square down each time you clear beside them.' },
 ]
 
 export const difficulties = [
@@ -40,11 +42,11 @@ export const shots: Shot[] = [
     { id: 'glacier', title: 'Glacier Sound', caption: 'Ice, some with a jewel inside, under the northern lights.' },
     { id: 'coral', title: 'Coral Lagoon', caption: 'One jewel and one piece of coral left to clear.' },
     { id: 'kelp', title: 'Kelp Hollow', caption: 'A column goes, and the last algae is within reach.' },
-    { id: 'ember', title: 'Ember Isles', caption: 'Four clears in a row, and the tide is nearly full.' },
-    { id: 'pearl', title: 'Moonpearl Deep', caption: 'Boards come in many shapes, each with its own pools.' },
+    { id: 'ember', title: 'Ember Isles', caption: 'Two coals are nearly out of time, with six and five pieces to go.' },
+    { id: 'pearl', title: 'Moonpearl Deep', caption: 'Two pearls on their way down to the glowing squares.' },
+    { id: 'daily', title: 'Daily tide', caption: 'A new level each day, and a calendar to catch up on the ones you missed.' },
     { id: 'chart', title: 'The sea chart', caption: 'Ten levels to a sea, with up to three stars for each.' },
     { id: 'endless', title: 'Endless', caption: 'A long streak sends light right across the board.' },
-    { id: 'home', title: 'The main menu', caption: 'Pick your weather and set out.' },
     { id: 'win', title: 'Perfect tide', caption: 'Fewer pieces earn more stars.' },
 ]
 

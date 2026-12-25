@@ -4,7 +4,7 @@ import { fontVariables } from "@/components/glass-tide/fonts"
 import { ASSETS, CONTACT } from "@/components/glass-tide/data"
 import { SiteFooter } from "@/components/glass-tide/sections"
 
-const description = 'Glass Tide collects no personal data. No accounts, analytics, ads or tracking: your progress stays on your device.'
+const description = 'Glass Tide collects no personal data. No accounts, analytics, ads or tracking. Your progress stays on your devices and in your own iCloud.'
 
 export const metadata: Metadata = {
   title: 'Privacy Policy · Glass Tide',
@@ -19,7 +19,7 @@ export const metadata: Metadata = {
   },
 }
 
-const updated = 'December 24, 2026'
+const updated = 'December 25, 2026'
 const link = 'text-tl-sun underline decoration-white/30 underline-offset-4 hover:decoration-tl-sun'
 
 const sections = [
@@ -32,10 +32,13 @@ const sections = [
     </>,
   },
   {
-    title: 'Your progress stays on your device',
+    title: 'Your progress stays with you',
     body: <>
-      Your levels, scores and settings are stored only on your own iPad or Mac. We never receive them. If you back up
-      your device, that backup may include them. Deleting the game from an iPad removes them from it.
+      Your levels, scores and settings are stored on your own iPad or Mac. From version 1.1, if you&rsquo;re signed in to
+      iCloud, the game also keeps your stars, best scores, daily tide results and which tips you&rsquo;ve seen in your own
+      iCloud account, so they follow you between your devices. Apple stores them for you, and we can&rsquo;t see them. Turn
+      off <strong className="text-white">Sync progress with iCloud</strong> in the game&rsquo;s settings to stop
+      syncing. If you back up your device, that backup may include your progress too.
     </>,
   },
   {
@@ -59,7 +62,7 @@ const sections = [
   {
     title: 'No online features',
     body: <>
-      The game needs the internet only to buy the full game or restore it. There is no chat, sharing, multiplayer or
+      The game needs the internet only to buy the full game, restore it or sync your progress with iCloud. There is no chat, sharing, multiplayer or
       user-generated content, and it doesn&rsquo;t use your location, camera, microphone, contacts or photos.
     </>,
   },
