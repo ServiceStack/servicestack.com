@@ -30,8 +30,8 @@ export function Hero() {
             </div>
             <div className="it-in relative mx-auto mt-14 max-w-5xl px-4 pb-20 sm:px-6 sm:pb-28" style={{ animationDelay: '.55s' }}>
                 <div className="it-ipad">
-                    <img src={shotUrl('home')} width={1600} height={1200} fetchPriority="high" className="aspect-[4/3] w-full rounded-[1.1rem] object-cover"
-                         alt="Intarsio on iPad: the Leaning Tower of Pisa, David and Dante hang finished in gilded frames" />
+                    <img src={shotUrl('evening')} width={1600} height={1200} fetchPriority="high" className="aspect-[4/3] w-full rounded-[1.1rem] object-cover"
+                         alt="Intarsio on iPad: the Trevi Fountain, Four Seasons in One Head and Giuliano de’ Medici hang finished in gilded frames" />
                 </div>
             </div>
         </section>
@@ -55,14 +55,14 @@ export function Stats() {
 
 const features = [
     {
-        shot: 'blocks', title: 'Lift a block. Feel it settle.',
+        shot: 'trevi', title: 'Lift a block. Feel it settle.',
         text: 'Drag maple, walnut, oak and cherry onto the board until there isn’t a gap left. A gold outline shows where each block will land, and a faint drawing shows what you’re making.',
-        points: ['Big blocks, moved with a finger or the mouse', 'Move a block again whenever you like', 'You can’t fail a masterpiece'],
+        points: ['Drag a block, or tap it and then tap where it goes', 'Move a block again whenever you like', 'You can’t fail a masterpiece'],
     },
     {
-        shot: 'reveal', title: 'A sweep of golden light',
+        shot: 'stagioni', title: 'A sweep of golden light',
         text: 'When the last block drops in, the joins glow and your plain wooden shapes become the finished work, with one good story about it to take away.',
-        points: ['Buildings and sculptures appear as inlaid wood', 'Famous paintings come from the original works', 'Look closer: pinch to zoom in your museum'],
+        points: ['Buildings and sculptures appear as inlaid wood', 'The Mona Lisa, Dante, Canaletto and Raphael come from the original paintings', 'Look closer: pinch to zoom in your museum'],
     },
     {
         shot: 'classic', title: 'And Classic, for every night',
@@ -161,8 +161,8 @@ export function Pricing() {
                         <h3 className="it-display text-2xl text-it-ivory">The full game</h3>
                         <p className="mt-3"><span className="it-display it-gold text-5xl">$3.99</span> <span className="text-xl italic text-it-ivory/85">once</span></p>
                         <ul className="mt-5 space-y-2 text-xl text-it-ivory/90">
-                            <li>Six more masterpieces, including the <em>Mona Lisa</em></li>
-                            <li>New evenings after that, when all twelve return in new pieces</li>
+                            <li>Eighteen more masterpieces, including the <em>Mona Lisa</em></li>
+                            <li>New evenings after that, when they all return in new pieces</li>
                             <li>Buy it once for both iPad and Mac</li>
                             <li>Family Sharing included</li>
                         </ul>

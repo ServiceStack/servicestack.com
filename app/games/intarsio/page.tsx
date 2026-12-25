@@ -8,7 +8,7 @@ import { trailerId } from "@/components/intarsio/data"
 import { RevealObserver } from "@/components/spell-stone/effects"
 import { Comforts, Features, Hero, Pricing, SectionHeading, SiteFooter, Stats } from "@/components/intarsio/sections"
 
-const description = 'A calm wooden block puzzle for iPad and Mac. Fit the pieces together, complete 12 Italian masterpieces and hang them in your own museum. Six are free, with no ads.'
+const description = 'A calm wooden block puzzle for iPad and Mac. Fit the pieces together, complete 24 Italian masterpieces and hang them in your own museum. Six are free, with no ads.'
 
 export const metadata: Metadata = {
   title: 'Intarsio · Wooden art puzzles for iPad and Mac by ServiceStack',
@@ -46,7 +46,7 @@ export default function IntarsioPage() {
         )}
         <section id="works" className="py-24 sm:py-32">
           <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
-            <SectionHeading eyebrow="Il mio museo" title="Twelve works, four rooms">
+            <SectionHeading eyebrow="Il mio museo" title="Twenty-four works, four rooms">
               Every work you finish is hung in your museum. Choose a room to see what&apos;s waiting.
             </SectionHeading>
             <Museum />

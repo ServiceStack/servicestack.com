@@ -299,7 +299,7 @@ function IntarsioFaq() {
             <details id="intarsio-faq-price" className="gs-qa">
                 <summary>What&apos;s free, and what costs money?</summary>
                 <div className="gs-answer">
-                    <p>The first six works and all of <strong>Classic</strong> are free, with every level of effort, help and undo. One payment of $3.99 unlocks the other six works, and the evenings after them, when all twelve return in new pieces. Prices vary by country.</p>
+                    <p>The first six works and all of <strong>Classic</strong> are free, with every level of effort, help and undo. One payment of $3.99 unlocks the other eighteen works, and the evenings after them, when they all return in new pieces. Prices vary by country.</p>
                     <p>There are no subscriptions or ads.</p>
                 </div>
             </details>
@@ -319,7 +319,7 @@ function IntarsioFaq() {
             <details id="intarsio-faq-play" className="gs-qa">
                 <summary>How do I play?</summary>
                 <div className="gs-answer">
-                    <p>Drag the wooden blocks onto the board until the whole picture is filled. Lift a block to move it again, or drop it off the board to put it back in the tray.</p>
+                    <p>Drag the wooden blocks onto the board until the whole picture is filled. You can also tap a block, then tap where it goes. Lift a block to move it again, or drop it off the board to put it back in the tray.</p>
                     <p>Stuck? Tap <strong>Aiuto</strong> (Help) and the game places a block for you. Use it as often as you like: you can&apos;t fail a masterpiece.</p>
                 </div>
             </details>
@@ -333,7 +333,7 @@ function IntarsioFaq() {
                 <summary>When do new works arrive?</summary>
                 <div className="gs-answer">
                     <p>Finish all three works, and the next three are ready from 4 o&apos;clock the next morning. If you miss a day, they wait for you.</p>
-                    <p>With the full game, you can also open any of the twelve from <strong>My Museum</strong> whenever you like.</p>
+                    <p>With the full game, you can also open any of the 24 works from <strong>My Museum</strong> whenever you like.</p>
                 </div>
             </details>
             <details id="intarsio-faq-sound" className="gs-qa">
