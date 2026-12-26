@@ -1,7 +1,7 @@
 import type { Metadata } from 'next'
 import Link from 'next/link'
 import { Inter } from 'next/font/google'
-import { ArrowRight, ArrowUpRight, Landmark, Plane, Radio, Spade, Sparkles, Waves } from "lucide-react"
+import { ArrowRight, ArrowUpRight, Flower2, Landmark, Plane, Radio, Spade, Sparkles, Waves } from "lucide-react"
 
 const inter = Inter({ subsets: ['latin'], variable: '--font-inter', display: 'swap' })
 
@@ -71,6 +71,7 @@ export default function Home() {
           <Link href="/games/carte-diem" className="hidden rounded-full px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white sm:inline-block">Carte Diem</Link>
           <Link href="/games/intarsio" className="hidden rounded-full px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white lg:inline-block">Intarsio</Link>
           <Link href="/games/glass-tide" className="hidden rounded-full px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white lg:inline-block">Glass Tide</Link>
+          <Link href="/games/koizen" className="hidden rounded-full px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white 2xl:inline-block">Koizen</Link>
           <Link href="/games/spell-stone" className="hidden rounded-full px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white sm:inline-block">Spell &amp; Stone</Link>
           <Link href="/games/cortex-zero" className="hidden rounded-full px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white sm:inline-block">Cortex Zero</Link>
           <Link href="/games/stormbreak-squadron" className="hidden rounded-full px-3 py-2 text-slate-300 transition-colors hover:bg-white/5 hover:text-white lg:inline-block">Stormbreak Squadron</Link>
@@ -161,6 +162,29 @@ export default function Home() {
               </p>
               <p className="mt-2 text-sm font-medium text-slate-300">iPad · Mac</p>
               <span className="mt-7 inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-b from-white to-amber-100 px-6 py-3 font-bold text-teal-950 shadow-lg shadow-black/30 transition-transform group-hover:translate-x-1">
+                Explore the game <ArrowRight className="h-4 w-4" />
+              </span>
+            </div>
+          </div>
+        </Link>
+
+        {/* Featured: Koizen */}
+        <Link href="/games/koizen" aria-label="Koizen: explore the game"
+              className="mt-8 group relative block overflow-hidden rounded-[2rem] shadow-2xl shadow-black/60 ring-1 ring-rose-200/15 transition-all duration-500 hover:ring-rose-200/40 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-rose-200">
+          <div className="relative aspect-[4/5] sm:aspect-[16/10] lg:aspect-[21/9]">
+            <img src="/img/games/koizen-card.webp" alt=""
+                 className="absolute inset-0 h-full w-full object-cover object-[88%_50%] transition-transform duration-[1.5s] ease-out group-hover:scale-105" />
+            <div className="absolute inset-0 bg-gradient-to-t from-[#061818] via-[#061818]/60 to-transparent lg:bg-gradient-to-r lg:from-[#061818]/95 lg:from-[22%] lg:via-[#061818]/50 lg:via-[40%] lg:to-transparent lg:to-[58%]" />
+            <div className="absolute inset-x-0 bottom-0 p-6 sm:p-10 lg:inset-y-0 lg:right-auto lg:flex lg:max-w-md lg:flex-col lg:justify-center lg:p-12">
+              <p className="inline-flex w-fit items-center gap-2 rounded-full border border-rose-200/30 bg-black/40 px-3 py-1 text-xs font-bold uppercase tracking-[0.2em] text-rose-100 backdrop-blur">
+                <Flower2 className="h-3.5 w-3.5" /> New game · Coming soon
+              </p>
+              <h2 className="mt-4 text-4xl font-extrabold tracking-tight text-white sm:text-5xl">Koizen</h2>
+              <p className="mt-4 max-w-md text-base leading-relaxed text-slate-200 sm:text-lg">
+                Turn the stones and wake the lotus in a koi pond, a sand garden and a rainy window. 600 calm levels, and the first 50 are free, with no ads.
+              </p>
+              <p className="mt-2 text-sm font-medium text-slate-300">iPhone · iPad</p>
+              <span className="mt-7 inline-flex w-fit items-center gap-2 rounded-full bg-gradient-to-b from-white to-amber-100 px-6 py-3 font-bold text-emerald-950 shadow-lg shadow-black/30 transition-transform group-hover:translate-x-1">
                 Explore the game <ArrowRight className="h-4 w-4" />
               </span>
             </div>
@@ -283,6 +307,7 @@ export default function Home() {
             <Link href="/games/carte-diem" className="hover:text-slate-300">Carte Diem</Link>
             <Link href="/games/intarsio" className="hover:text-slate-300">Intarsio</Link>
             <Link href="/games/glass-tide" className="hover:text-slate-300">Glass Tide</Link>
+            <Link href="/games/koizen" className="hover:text-slate-300">Koizen</Link>
             <Link href="/games/spell-stone" className="hover:text-slate-300">Spell &amp; Stone</Link>
             <Link href="/games/cortex-zero" className="hover:text-slate-300">Cortex Zero</Link>
             <Link href="/games/stormbreak-squadron" className="hover:text-slate-300">Stormbreak Squadron</Link>

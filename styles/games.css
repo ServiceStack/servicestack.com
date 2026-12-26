@@ -39,6 +39,10 @@
     --accent: #ffe0a0; --accent-2: #35d6c0; --accent-ink: #06303d; --accent-glow: rgba(54, 205, 187, .36);
 }
 
+.gs-page [data-game="koizen"], .gs-page[data-game="koizen"], .gs-page:has(#game-koizen:checked) {
+    --accent: #fdf0cf; --accent-2: #ff9dbd; --accent-ink: #0a2424; --accent-glow: rgba(90, 190, 165, .34);
+}
+
 html:has(.gs-page) { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; background: #0b0c12; color-scheme: dark; }
 .gs-page {
     min-height: 100vh;

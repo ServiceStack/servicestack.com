@@ -452,6 +452,79 @@ function GlassTideFaq() {
     )
 }
 
+function KoizenFaq() {
+    return (
+        <>
+            <details id="koizen-faq-play" className="gs-qa">
+                <summary>How do I play?</summary>
+                <div className="gs-answer">
+                    <p>Drag a stone into the garden and tap it to turn it. Join the channels until water reaches every lotus. Coloured streams need lotuses of the same colour.</p>
+                    <p>In the Sand Garden you fit trays of sand, and in the Rainy Window panes of glass. The rules are the same everywhere.</p>
+                </div>
+            </details>
+            <details id="koizen-faq-stuck" className="gs-qa">
+                <summary>I&apos;m stuck on a level</summary>
+                <div className="gs-answer">
+                    <p>Tap the light bulb for help with one stone. Use it as often as you like: it costs nothing. The arrow beside it starts the level again.</p>
+                    <p>You can also tap the level&apos;s name to choose another one, or switch to <strong>Gentle</strong> in Settings, which places a stone or two for you.</p>
+                </div>
+            </details>
+            <details id="koizen-faq-locked" className="gs-qa">
+                <summary>Why can&apos;t I open the next chapter?</summary>
+                <div className="gs-answer">
+                    <p>A chapter opens when you finish seven of the ten levels in the one before it. The Koi Pond is free for 30 levels, and the Sand Garden and Rainy Window for 10 each. The rest is part of the full game.</p>
+                </div>
+            </details>
+            <details id="koizen-faq-purchase" className="gs-qa">
+                <summary>I bought the full game, but it&apos;s still locked</summary>
+                <div className="gs-answer">
+                    <p>Reopen the game while online and it checks for your purchase. If it&apos;s still locked, go to <strong>Settings → The whole game → Restore an earlier purchase</strong>. If that doesn&apos;t help, send us a message below.</p>
+                    <p>If it says purchases are turned off, a grown-up can allow them on the device in <strong>Settings → Screen Time → Content &amp; Privacy Restrictions</strong>.</p>
+                    <p>Payments and refunds are handled by Apple. To request a refund, visit <a href="https://reportaproblem.apple.com" rel="noopener">reportaproblem.apple.com</a>.</p>
+                </div>
+            </details>
+            <details id="koizen-faq-family" className="gs-qa">
+                <summary>Can my family share it?</summary>
+                <div className="gs-answer">
+                    <p>Yes. The full game supports Family Sharing, so one purchase covers your Apple family group.</p>
+                </div>
+            </details>
+            <details id="koizen-faq-sound" className="gs-qa">
+                <summary>I can&apos;t hear anything</summary>
+                <div className="gs-answer">
+                    <p>Check that your device isn&apos;t in Silent Mode and that sound is on, using the speaker button in the game. Music, water and stones each have their own level in Settings.</p>
+                </div>
+            </details>
+            <details id="koizen-faq-bedtime" className="gs-qa">
+                <summary>What are Bedtime mode, Evening Sit and Drift Off?</summary>
+                <div className="gs-answer">
+                    <p><strong>Bedtime mode</strong> dims and warms everything, and is free. <strong>Evening Sit</strong> is three slow breaths and three easy gardens. <strong>Drift Off</strong> plays the sound of a place with the screen locked, then fades away. The last two are part of the full game. You&apos;ll find them all under the moon button.</p>
+                </div>
+            </details>
+            <details id="koizen-faq-progress" className="gs-qa">
+                <summary>Will I lose my progress?</summary>
+                <div className="gs-answer">
+                    <p>The game saves after every move, and updates keep your progress. It stays on the device you play on, so it isn&apos;t shared between devices, and deleting the game deletes it. Your purchase isn&apos;t lost: you can restore it.</p>
+                </div>
+            </details>
+            <details id="koizen-faq-bug" className="gs-qa">
+                <summary>How do I report a bug?</summary>
+                <div className="gs-answer">
+                    <p>Use the form below and tell us the place and level, what you did and what you expected to happen. A screenshot or screen recording helps a lot.</p>
+                    <p>You&apos;ll find the game version in <strong>Settings → General → iPhone Storage</strong> or <strong>iPad Storage</strong>, under <strong>Koizen</strong>.</p>
+                </div>
+            </details>
+            <details id="koizen-faq-privacy" className="gs-qa">
+                <summary>What data does the game collect?</summary>
+                <div className="gs-answer">
+                    <p>None. Koizen has no accounts, ads or analytics, and your progress is saved only on your own device.</p>
+                    <p>If you contact us, we use your email address only to reply to you, and keep your message privately so we can follow up. See the <a href="/games/koizen/privacy">Koizen Privacy Policy</a>.</p>
+                </div>
+            </details>
+        </>
+    )
+}
+
 export const faqs: Record<GameId, () => React.ReactNode> = {
     'spell-stone': SpellStoneFaq,
     'cortex-zero': CortexZeroFaq,
@@ -459,4 +532,5 @@ export const faqs: Record<GameId, () => React.ReactNode> = {
     'carte-diem': CarteDiemFaq,
     'intarsio': IntarsioFaq,
     'glass-tide': GlassTideFaq,
+    'koizen': KoizenFaq,
 }

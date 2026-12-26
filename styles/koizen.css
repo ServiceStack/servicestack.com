@@ -1,0 +1,71 @@
+/* Koizen product page theme: the pond at dusk, cream lettering and lotus pink */
+
+@theme {
+  --font-kz-display: var(--font-kz-newsreader), "New York", Georgia, serif;
+  --font-kz-body: var(--font-kz-figtree), system-ui, sans-serif;
+
+  --color-kz-ink: #0a2424;
+  --color-kz-ink-2: #061818;
+  --color-kz-paper: #f3f6ef;
+  --color-kz-mist: #a3c2ba;
+  --color-kz-cream: #fdf0cf;
+  --color-kz-lotus: #ff9dbd;
+}
+
+/* next/font defines its variables on .kz-page, so the font tokens must resolve there, not on :root */
+.kz-page {
+  --font-kz-display: var(--font-kz-newsreader), "New York", Georgia, serif;
+  --font-kz-body: var(--font-kz-figtree), system-ui, sans-serif;
+  background: var(--color-kz-ink);
+  color: var(--color-kz-paper);
+  font-family: var(--font-kz-body);
+  overflow-x: clip;
+}
+.kz-page ::selection { background: #ff9dbd55; color: #fff; }
+
+.kz-display { font-family: var(--font-kz-display); font-weight: 600; letter-spacing: -.01em; }
+.kz-lift { text-shadow: 0 1px 2px #061818b3, 0 2px 22px #061818cc; }
+
+/* The pond is clear at the top and sinks into the page below */
+.kz-hero-veil { background: linear-gradient(180deg, #061818a6 0%, #06181880 45%, var(--color-kz-ink) 100%); }
+.kz-night-veil { background: linear-gradient(180deg, var(--color-kz-ink) 0%, #061818a6 22%, #061818a6 75%, var(--color-kz-ink) 100%); }
+
+/* The game's own cream button */
+.kz-btn {
+  display: inline-flex; align-items: center; gap: .5rem; padding: .9rem 1.9rem; border-radius: 999px;
+  font-family: var(--font-kz-display); font-size: 1.3rem; font-weight: 600; line-height: 1.2; color: #17302b;
+  background: var(--color-kz-cream); box-shadow: 0 14px 30px -10px #000c; transition: transform .2s ease, box-shadow .2s ease;
+}
+.kz-btn:hover { transform: translateY(-2px); box-shadow: 0 20px 34px -12px #000c; }
+
+.kz-place { position: relative; overflow: hidden; aspect-ratio: 16 / 9.6; border-radius: 1.25rem; border: 2px solid #fdf0cf59; transition: border-color .3s ease, box-shadow .3s ease; }
+.kz-place:hover { border-color: #fdf0cfb3; }
+.kz-place[aria-selected="true"] { border-color: var(--color-kz-cream); box-shadow: 0 0 0 3px #fdf0cf40; }
+.kz-place-name { position: absolute; inset: auto 0 0; padding: 1.8rem .9rem .7rem; text-align: left; font-family: var(--font-kz-display); font-size: clamp(.95rem, 1.6vw, 1.35rem); font-weight: 600; line-height: 1.15; background: linear-gradient(180deg, transparent, #000c); }
+
+.kz-ipad {
+  padding: clamp(.45rem, 1.5vw, .95rem); border-radius: clamp(1.4rem, 3vw, 2rem); background: #0b0d10;
+  box-shadow: inset 0 0 0 1px #ffffff33, 0 0 0 1px #000, 0 50px 90px -40px #000;
+}
+
+.kz-panel { padding: 1.9rem; border-radius: 1.6rem; border: 1px solid #ffffff26; background: #061818cc; }
+.kz-panel-main { border-color: var(--color-kz-cream); background: #123c38e6; }
+.kz-list { display: grid; gap: .7rem; font-size: 1.2rem; line-height: 1.5; }
+.kz-list li { position: relative; padding-left: 1.75rem; }
+.kz-list li::before { content: ""; position: absolute; left: 0; top: .5em; width: .75rem; height: .75rem; border-radius: 0 60% 0 60%; background: var(--color-kz-lotus); }
+
+.kz-page a:focus-visible, .kz-page button:focus-visible { outline: 3px solid var(--color-kz-cream); outline-offset: 3px; }
+
+@keyframes kz-in {
+  from { opacity: 0; transform: translateY(14px); }
+  to { opacity: 1; transform: none; }
+}
+.kz-in { animation: kz-in .9s cubic-bezier(.2,.7,.2,1) both; }
+
+@media (prefers-reduced-motion: reduce) {
+  .kz-in { animation: none; }
+  .kz-btn, .kz-place { transition: none; }
+}
+
+/* Keep overscroll and the area behind the page dark */
+html:has(.kz-page), html:has(.kz-page) body { background: var(--color-kz-ink); color-scheme: dark; }
