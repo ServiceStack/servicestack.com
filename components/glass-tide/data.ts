@@ -4,7 +4,7 @@
 export const ASSETS = '/img/glass-tide'
 export const CONTACT = 'team@servicestack.net'
 
-// On YouTube: https://youtu.be/hgBk3Vhx8Jo
+// The same trailer on YouTube, linked under our own copy (public/img/glass-tide/trailer.mp4)
 export const trailerId = 'hgBk3Vhx8Jo'
 
 export type Sea = { id: string, name: string, levels: string, music: string, text: string, free: boolean }
