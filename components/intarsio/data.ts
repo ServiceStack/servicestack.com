@@ -3,8 +3,6 @@
 
 export const ASSETS = '/img/intarsio'
 export const CONTACT = 'team@servicestack.net'
-/** The trailer's YouTube video ID. The section stays hidden while this is empty. */
-export const trailerId: string = 'mkMptc8Yaeg'
 
 export type Work = {
     id: string
