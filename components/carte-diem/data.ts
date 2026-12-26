@@ -3,8 +3,6 @@
 
 export const ASSETS = '/img/carte-diem'
 export const CONTACT = 'team@servicestack.net'
-/** The trailer's YouTube video ID */
-export const trailerId = 'Gym38tAshBY'
 
 export type CardGame = {
     id: string
